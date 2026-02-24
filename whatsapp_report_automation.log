@@ -1,0 +1,19 @@
+2026-02-19 09:38:42,114 - INFO - Download directory: C:\Users\osanda\Downloads
+2026-02-19 09:38:42,115 - INFO - Setting up Chrome...
+2026-02-19 09:39:02,303 - INFO - WhatsApp Web loaded successfully.
+2026-02-19 09:39:02,423 - INFO - First run scheduled at :42 -> 2026-02-19 09:41:59
+2026-02-19 09:41:59,560 - INFO - ========== CYCLE #1 (2026-02-19 09:41:59) ==========
+2026-02-19 09:41:59,585 - INFO - Downloading report 'ShipmentPriority_SKU_Report' from: http://172.20.245.28/grio/ShipCP2.php?download=1
+2026-02-19 09:44:00,457 - ERROR - ❌ Report download failed (ShipmentPriority_SKU_Report): Download did not complete for .csv within 120s
+Traceback (most recent call last):
+  File "C:\Users\osanda\Downloads\whatsapp\NewBot.py", line 372, in run_once
+    file_path = self.download_report(rep["name"], rep["download_url"], rep["ext"])
+  File "C:\Users\osanda\Downloads\whatsapp\NewBot.py", line 335, in download_report
+    file_path = wait_for_new_download(self.download_dir, ext, before_set=before, timeout=120)
+  File "C:\Users\osanda\Downloads\whatsapp\NewBot.py", line 126, in wait_for_new_download
+    raise RuntimeError(f"Download did not complete for .{ext} within {timeout}s")
+RuntimeError: Download did not complete for .csv within 120s
+2026-02-19 09:44:00,463 - INFO - Next run (at :42): 2026-02-19 10:41:59
+2026-02-19 09:48:36,956 - INFO - Bot stopped by user (Ctrl+C).
+2026-02-19 09:48:36,957 - INFO - Closing browser...
+2026-02-19 09:48:49,150 - INFO - Browser closed.

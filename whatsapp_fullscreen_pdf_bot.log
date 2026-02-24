@@ -1,0 +1,353 @@
+2026-02-19 09:49:00,888 - INFO - Download directory: C:\Users\osanda\Downloads
+2026-02-19 09:49:00,889 - INFO - Setting up Chrome...
+2026-02-19 09:49:09,589 - ERROR - Error setting up browser: Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=145.0.7632.76); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x106f3e3
+	0x106f424
+	0xe62090
+	0xe50fee
+	0xe6fb03
+	0xed56cc
+	0xeeb4b9
+	0xecebb6
+	0xea0319
+	0xea10d4
+	0x12c46a4
+	0x12bf9a9
+	0x12dc940
+	0x10880f8
+	0x108fe4d
+	0x1077c18
+	0x1077de2
+	0x10618ea
+	0x76986739
+	0x777a8acf
+	0x777a8a9d
+Traceback (most recent call last):
+  File "C:\Users\osanda\Downloads\whatsapp\NewBotV1.py", line 256, in setup_browser
+    WebDriverWait(self.driver, WAIT_LOGIN_SECONDS).until(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        EC.presence_of_element_located((By.XPATH, "//div[@contenteditable='true'][@data-tab='3']"))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\osanda\AppData\Local\Programs\Python\Python314\Lib\site-packages\selenium\webdriver\support\wait.py", line 112, in until
+    value = method(self._driver)
+  File "C:\Users\osanda\AppData\Local\Programs\Python\Python314\Lib\site-packages\selenium\webdriver\support\expected_conditions.py", line 92, in _predicate
+    return driver.find_element(*locator)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\osanda\AppData\Local\Programs\Python\Python314\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 802, in find_element
+    return self.execute(Command.FIND_ELEMENT, {"using": by, "value": value})["value"]
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\osanda\AppData\Local\Programs\Python\Python314\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 432, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\osanda\AppData\Local\Programs\Python\Python314\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.InvalidSessionIdException: Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=145.0.7632.76); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x106f3e3
+	0x106f424
+	0xe62090
+	0xe50fee
+	0xe6fb03
+	0xed56cc
+	0xeeb4b9
+	0xecebb6
+	0xea0319
+	0xea10d4
+	0x12c46a4
+	0x12bf9a9
+	0x12dc940
+	0x10880f8
+	0x108fe4d
+	0x1077c18
+	0x1077de2
+	0x10618ea
+	0x76986739
+	0x777a8acf
+	0x777a8a9d
+
+2026-02-19 09:49:09,614 - ERROR - Failed to setup browser. Exiting...
+2026-02-19 09:49:35,606 - INFO - Download directory: C:\Users\osanda\Downloads
+2026-02-19 09:49:35,607 - INFO - Setting up Chrome...
+2026-02-19 09:49:44,710 - INFO - WhatsApp Web loaded successfully.
+2026-02-19 09:49:44,789 - INFO - First run scheduled at :53 -> 2026-02-19 09:52:59
+2026-02-19 09:52:59,863 - INFO - ========== CYCLE #1 (2026-02-19 09:52:59) ==========
+2026-02-19 09:52:59,911 - INFO - Opening dashboard: http://172.20.245.28/GRIO/new.php
+2026-02-19 09:53:04,603 - INFO - Full page size detected: 1681 x 1294
+2026-02-19 09:53:06,202 - INFO - Saved FULL screenshot: C:\Users\osanda\Downloads\ST3_Curing_20260219_095306.png
+2026-02-19 09:53:06,644 - INFO - Converted to PDF: C:\Users\osanda\Downloads\ST3_Curing_20260219_095306.pdf
+2026-02-19 09:53:06,684 - INFO - Opening chat: MeeeeeOsanda
+2026-02-19 09:54:11,892 - INFO - Clicked attach menu item: Document
+2026-02-19 09:54:28,690 - INFO - ✅ Sent DOCUMENT to 'MeeeeeOsanda': ST3_Curing_20260219_095306.pdf
+2026-02-19 09:54:31,240 - ERROR - ❌ Sending failed to 'MeeeeeOsanda' (ST3_Curing): Message: unknown error: ChromeDriver only supports characters in the BMP
+  (Session info: chrome=145.0.7632.76)
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x106f3e3
+	0x106f424
+	0xe62090
+	0xee5e85
+	0xea70cb
+	0xea6711
+	0xecee1c
+	0xea1b94
+	0xecefe4
+	0xeebb23
+	0xecebb6
+	0xea0319
+	0xea10d4
+	0x12c46a4
+	0x12bf9a9
+	0x12dc940
+	0x10880f8
+	0x108fe4d
+	0x1077c18
+	0x1077de2
+	0x10618ea
+	0x76986739
+	0x777a8acf
+	0x777a8a9d
+Traceback (most recent call last):
+  File "C:\Users\osanda\Downloads\whatsapp\NewBotV1.py", line 392, in run_once
+    self.send_document_and_msg(group, pdf_path, caption=caption)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\osanda\Downloads\whatsapp\NewBotV1.py", line 375, in send_document_and_msg
+    send_text_message(self.driver, caption)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\osanda\Downloads\whatsapp\NewBotV1.py", line 209, in send_text_message
+    box.send_keys(line)
+    ~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\osanda\AppData\Local\Programs\Python\Python314\Lib\site-packages\selenium\webdriver\remote\webelement.py", line 276, in send_keys
+    self._execute(
+    ~~~~~~~~~~~~~^
+        Command.SEND_KEYS_TO_ELEMENT, {"text": "".join(keys_to_typing(value)), "value": keys_to_typing(value)}
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\osanda\AppData\Local\Programs\Python\Python314\Lib\site-packages\selenium\webdriver\remote\webelement.py", line 508, in _execute
+    return self._parent.execute(command, params)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\osanda\AppData\Local\Programs\Python\Python314\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 432, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\osanda\AppData\Local\Programs\Python\Python314\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.WebDriverException: Message: unknown error: ChromeDriver only supports characters in the BMP
+  (Session info: chrome=145.0.7632.76)
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x106f3e3
+	0x106f424
+	0xe62090
+	0xee5e85
+	0xea70cb
+	0xea6711
+	0xecee1c
+	0xea1b94
+	0xecefe4
+	0xeebb23
+	0xecebb6
+	0xea0319
+	0xea10d4
+	0x12c46a4
+	0x12bf9a9
+	0x12dc940
+	0x10880f8
+	0x108fe4d
+	0x1077c18
+	0x1077de2
+	0x10618ea
+	0x76986739
+	0x777a8acf
+	0x777a8a9d
+
+2026-02-19 09:54:31,300 - INFO - Opening dashboard: http://172.20.245.28/GRIO/tbm.php
+2026-02-19 09:55:35,313 - INFO - Full page size detected: 1685 x 1342
+2026-02-19 09:55:36,811 - INFO - Saved FULL screenshot: C:\Users\osanda\Downloads\ST3_TBM_20260219_095536.png
+2026-02-19 09:55:36,854 - INFO - Converted to PDF: C:\Users\osanda\Downloads\ST3_TBM_20260219_095536.pdf
+2026-02-19 09:55:36,897 - INFO - Opening chat: MeeeeeOsanda
+2026-02-19 09:56:41,704 - INFO - Clicked attach menu item: Document
+2026-02-19 09:56:58,438 - INFO - ✅ Sent DOCUMENT to 'MeeeeeOsanda': ST3_TBM_20260219_095536.pdf
+2026-02-19 09:57:00,779 - ERROR - ❌ Sending failed to 'MeeeeeOsanda' (ST3_TBM): Message: unknown error: ChromeDriver only supports characters in the BMP
+  (Session info: chrome=145.0.7632.76)
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x106f3e3
+	0x106f424
+	0xe62090
+	0xee5e85
+	0xea70cb
+	0xea6711
+	0xecee1c
+	0xea1b94
+	0xecefe4
+	0xeebb23
+	0xecebb6
+	0xea0319
+	0xea10d4
+	0x12c46a4
+	0x12bf9a9
+	0x12dc940
+	0x10880f8
+	0x108fe4d
+	0x1077c18
+	0x1077de2
+	0x10618ea
+	0x76986739
+	0x777a8acf
+	0x777a8a9d
+Traceback (most recent call last):
+  File "C:\Users\osanda\Downloads\whatsapp\NewBotV1.py", line 392, in run_once
+    self.send_document_and_msg(group, pdf_path, caption=caption)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\osanda\Downloads\whatsapp\NewBotV1.py", line 375, in send_document_and_msg
+    send_text_message(self.driver, caption)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\osanda\Downloads\whatsapp\NewBotV1.py", line 209, in send_text_message
+    box.send_keys(line)
+    ~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\osanda\AppData\Local\Programs\Python\Python314\Lib\site-packages\selenium\webdriver\remote\webelement.py", line 276, in send_keys
+    self._execute(
+    ~~~~~~~~~~~~~^
+        Command.SEND_KEYS_TO_ELEMENT, {"text": "".join(keys_to_typing(value)), "value": keys_to_typing(value)}
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\osanda\AppData\Local\Programs\Python\Python314\Lib\site-packages\selenium\webdriver\remote\webelement.py", line 508, in _execute
+    return self._parent.execute(command, params)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\osanda\AppData\Local\Programs\Python\Python314\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 432, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\osanda\AppData\Local\Programs\Python\Python314\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.WebDriverException: Message: unknown error: ChromeDriver only supports characters in the BMP
+  (Session info: chrome=145.0.7632.76)
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x106f3e3
+	0x106f424
+	0xe62090
+	0xee5e85
+	0xea70cb
+	0xea6711
+	0xecee1c
+	0xea1b94
+	0xecefe4
+	0xeebb23
+	0xecebb6
+	0xea0319
+	0xea10d4
+	0x12c46a4
+	0x12bf9a9
+	0x12dc940
+	0x10880f8
+	0x108fe4d
+	0x1077c18
+	0x1077de2
+	0x10618ea
+	0x76986739
+	0x777a8acf
+	0x777a8a9d
+
+2026-02-19 09:57:00,855 - INFO - Opening dashboard: http://172.20.245.28/grio/ShipCP2.php
+2026-02-19 09:57:36,545 - INFO - Full page size detected: 1685 x 2456
+2026-02-19 09:57:38,074 - INFO - Saved FULL screenshot: C:\Users\osanda\Downloads\Shp_SKU_20260219_095737.png
+2026-02-19 09:57:38,118 - INFO - Converted to PDF: C:\Users\osanda\Downloads\Shp_SKU_20260219_095737.pdf
+2026-02-19 09:57:38,189 - INFO - Opening chat: MeeeeeOsanda
+2026-02-19 09:58:43,577 - INFO - Clicked attach menu item: Document
+2026-02-19 09:59:00,360 - INFO - ✅ Sent DOCUMENT to 'MeeeeeOsanda': Shp_SKU_20260219_095737.pdf
+2026-02-19 09:59:02,770 - ERROR - ❌ Sending failed to 'MeeeeeOsanda' (Shp_SKU): Message: unknown error: ChromeDriver only supports characters in the BMP
+  (Session info: chrome=145.0.7632.76)
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x106f3e3
+	0x106f424
+	0xe62090
+	0xee5e85
+	0xea70cb
+	0xea6711
+	0xecee1c
+	0xea1b94
+	0xecefe4
+	0xeebb23
+	0xecebb6
+	0xea0319
+	0xea10d4
+	0x12c46a4
+	0x12bf9a9
+	0x12dc940
+	0x10880f8
+	0x108fe4d
+	0x1077c18
+	0x1077de2
+	0x10618ea
+	0x76986739
+	0x777a8acf
+	0x777a8a9d
+Traceback (most recent call last):
+  File "C:\Users\osanda\Downloads\whatsapp\NewBotV1.py", line 392, in run_once
+    self.send_document_and_msg(group, pdf_path, caption=caption)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\osanda\Downloads\whatsapp\NewBotV1.py", line 375, in send_document_and_msg
+    send_text_message(self.driver, caption)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\osanda\Downloads\whatsapp\NewBotV1.py", line 209, in send_text_message
+    box.send_keys(line)
+    ~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\osanda\AppData\Local\Programs\Python\Python314\Lib\site-packages\selenium\webdriver\remote\webelement.py", line 276, in send_keys
+    self._execute(
+    ~~~~~~~~~~~~~^
+        Command.SEND_KEYS_TO_ELEMENT, {"text": "".join(keys_to_typing(value)), "value": keys_to_typing(value)}
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\osanda\AppData\Local\Programs\Python\Python314\Lib\site-packages\selenium\webdriver\remote\webelement.py", line 508, in _execute
+    return self._parent.execute(command, params)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\osanda\AppData\Local\Programs\Python\Python314\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 432, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\osanda\AppData\Local\Programs\Python\Python314\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.WebDriverException: Message: unknown error: ChromeDriver only supports characters in the BMP
+  (Session info: chrome=145.0.7632.76)
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x106f3e3
+	0x106f424
+	0xe62090
+	0xee5e85
+	0xea70cb
+	0xea6711
+	0xecee1c
+	0xea1b94
+	0xecefe4
+	0xeebb23
+	0xecebb6
+	0xea0319
+	0xea10d4
+	0x12c46a4
+	0x12bf9a9
+	0x12dc940
+	0x10880f8
+	0x108fe4d
+	0x1077c18
+	0x1077de2
+	0x10618ea
+	0x76986739
+	0x777a8acf
+	0x777a8a9d
+
+2026-02-19 09:59:02,861 - INFO - Next run (at :53): 2026-02-19 10:52:59
+2026-02-19 10:05:09,166 - INFO - Bot stopped by user (Ctrl+C).
+2026-02-19 10:05:09,167 - INFO - Closing browser...
+2026-02-19 10:05:21,372 - INFO - Browser closed.

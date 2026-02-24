@@ -1,0 +1,389 @@
+2026-02-19 15:59:12,128 - INFO - Download directory: C:\Users\osanda\Downloads
+2026-02-19 15:59:12,129 - INFO - Setting up Chrome...
+2026-02-19 15:59:31,071 - INFO - WhatsApp Web loaded successfully.
+2026-02-19 15:59:31,071 - INFO - First run at 2026-02-19 15:59:59
+2026-02-19 16:00:04,080 - INFO - ========== CYCLE #1 (2026-02-19 16:00:04) ==========
+2026-02-19 16:00:04,081 - INFO - ----- Group cycle: ST3 Management Group -----
+2026-02-19 16:00:04,084 - INFO - Opening chat: ST3 Management Group
+2026-02-19 16:01:10,248 - INFO - Clicked attach menu item: Photos & videos
+2026-02-19 16:01:10,419 - INFO - Selected image: ShipCP2_20260219_1555.jpg (waiting for preview)
+2026-02-19 16:01:22,369 - ERROR - Failed sending 'ShipCP2' to 'ST3 Management Group': Send button not found
+Traceback (most recent call last):
+  File "C:\Users\osanda\Downloads\whatsapp\NewBotV3.py", line 433, in run_once_cycle
+    self.send_file_as_photo(group, fp, caption=caption)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\osanda\Downloads\whatsapp\NewBotV3.py", line 406, in send_file_as_photo
+    raise RuntimeError("Send button not found")
+RuntimeError: Send button not found
+2026-02-19 16:01:22,373 - INFO - Opening chat: ST3 Management Group
+2026-02-19 16:01:22,374 - ERROR - Failed sending 'ST3_TBM_SHIFT' to 'ST3 Management Group': Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x74f3e3
+	0x74f424
+	0x541ece
+	0x57f5a7
+	0x5aecd6
+	0x5aa792
+	0x5a9da7
+	0x51526e
+	0x51580e
+	0x515ced
+	0x9a46a4
+	0x99f9a9
+	0x9bc940
+	0x7680f8
+	0x76fe4d
+	0x514ec9
+	0x514510
+	0xaf097f
+	0x75a76739
+	0x77168acf
+	0x77168a9d
+Traceback (most recent call last):
+  File "C:\Users\osanda\Downloads\whatsapp\NewBotV3.py", line 433, in run_once_cycle
+    self.send_file_as_photo(group, fp, caption=caption)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\osanda\Downloads\whatsapp\NewBotV3.py", line 383, in send_file_as_photo
+    self.open_chat(contact_name)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\osanda\Downloads\whatsapp\NewBotV3.py", line 354, in open_chat
+    search_box = WebDriverWait(self.driver, 30).until(
+        EC.presence_of_element_located((By.XPATH, "//div[@contenteditable='true'][@data-tab='3']"))
+    )
+  File "C:\Users\osanda\AppData\Local\Programs\Python\Python314\Lib\site-packages\selenium\webdriver\support\wait.py", line 112, in until
+    value = method(self._driver)
+  File "C:\Users\osanda\AppData\Local\Programs\Python\Python314\Lib\site-packages\selenium\webdriver\support\expected_conditions.py", line 92, in _predicate
+    return driver.find_element(*locator)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\osanda\AppData\Local\Programs\Python\Python314\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 802, in find_element
+    return self.execute(Command.FIND_ELEMENT, {"using": by, "value": value})["value"]
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\osanda\AppData\Local\Programs\Python\Python314\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 432, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\osanda\AppData\Local\Programs\Python\Python314\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.InvalidSessionIdException: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x74f3e3
+	0x74f424
+	0x541ece
+	0x57f5a7
+	0x5aecd6
+	0x5aa792
+	0x5a9da7
+	0x51526e
+	0x51580e
+	0x515ced
+	0x9a46a4
+	0x99f9a9
+	0x9bc940
+	0x7680f8
+	0x76fe4d
+	0x514ec9
+	0x514510
+	0xaf097f
+	0x75a76739
+	0x77168acf
+	0x77168a9d
+
+2026-02-19 16:01:22,422 - INFO - Opening chat: ST3 Management Group
+2026-02-19 16:01:22,423 - ERROR - Failed sending 'ST3_Curing' to 'ST3 Management Group': Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x74f3e3
+	0x74f424
+	0x541ece
+	0x57f5a7
+	0x5aecd6
+	0x5aa792
+	0x5a9da7
+	0x51526e
+	0x51580e
+	0x515ced
+	0x9a46a4
+	0x99f9a9
+	0x9bc940
+	0x7680f8
+	0x76fe4d
+	0x514ec9
+	0x514510
+	0xaf097f
+	0x75a76739
+	0x77168acf
+	0x77168a9d
+Traceback (most recent call last):
+  File "C:\Users\osanda\Downloads\whatsapp\NewBotV3.py", line 433, in run_once_cycle
+    self.send_file_as_photo(group, fp, caption=caption)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\osanda\Downloads\whatsapp\NewBotV3.py", line 383, in send_file_as_photo
+    self.open_chat(contact_name)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\osanda\Downloads\whatsapp\NewBotV3.py", line 354, in open_chat
+    search_box = WebDriverWait(self.driver, 30).until(
+        EC.presence_of_element_located((By.XPATH, "//div[@contenteditable='true'][@data-tab='3']"))
+    )
+  File "C:\Users\osanda\AppData\Local\Programs\Python\Python314\Lib\site-packages\selenium\webdriver\support\wait.py", line 112, in until
+    value = method(self._driver)
+  File "C:\Users\osanda\AppData\Local\Programs\Python\Python314\Lib\site-packages\selenium\webdriver\support\expected_conditions.py", line 92, in _predicate
+    return driver.find_element(*locator)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\osanda\AppData\Local\Programs\Python\Python314\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 802, in find_element
+    return self.execute(Command.FIND_ELEMENT, {"using": by, "value": value})["value"]
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\osanda\AppData\Local\Programs\Python\Python314\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 432, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\osanda\AppData\Local\Programs\Python\Python314\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.InvalidSessionIdException: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x74f3e3
+	0x74f424
+	0x541ece
+	0x57f5a7
+	0x5aecd6
+	0x5aa792
+	0x5a9da7
+	0x51526e
+	0x51580e
+	0x515ced
+	0x9a46a4
+	0x99f9a9
+	0x9bc940
+	0x7680f8
+	0x76fe4d
+	0x514ec9
+	0x514510
+	0xaf097f
+	0x75a76739
+	0x77168acf
+	0x77168a9d
+
+2026-02-19 16:01:22,433 - INFO - ----- Group cycle: GRI ST3 MANUFACTURING -----
+2026-02-19 16:01:22,438 - INFO - Opening chat: GRI ST3 MANUFACTURING
+2026-02-19 16:01:22,444 - ERROR - Failed sending 'ShipCP2' to 'GRI ST3 MANUFACTURING': Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x74f3e3
+	0x74f424
+	0x541ece
+	0x57f5a7
+	0x5aecd6
+	0x5aa792
+	0x5a9da7
+	0x51526e
+	0x51580e
+	0x515ced
+	0x9a46a4
+	0x99f9a9
+	0x9bc940
+	0x7680f8
+	0x76fe4d
+	0x514ec9
+	0x514510
+	0xaf097f
+	0x75a76739
+	0x77168acf
+	0x77168a9d
+Traceback (most recent call last):
+  File "C:\Users\osanda\Downloads\whatsapp\NewBotV3.py", line 433, in run_once_cycle
+    self.send_file_as_photo(group, fp, caption=caption)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\osanda\Downloads\whatsapp\NewBotV3.py", line 383, in send_file_as_photo
+    self.open_chat(contact_name)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\osanda\Downloads\whatsapp\NewBotV3.py", line 354, in open_chat
+    search_box = WebDriverWait(self.driver, 30).until(
+        EC.presence_of_element_located((By.XPATH, "//div[@contenteditable='true'][@data-tab='3']"))
+    )
+  File "C:\Users\osanda\AppData\Local\Programs\Python\Python314\Lib\site-packages\selenium\webdriver\support\wait.py", line 112, in until
+    value = method(self._driver)
+  File "C:\Users\osanda\AppData\Local\Programs\Python\Python314\Lib\site-packages\selenium\webdriver\support\expected_conditions.py", line 92, in _predicate
+    return driver.find_element(*locator)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\osanda\AppData\Local\Programs\Python\Python314\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 802, in find_element
+    return self.execute(Command.FIND_ELEMENT, {"using": by, "value": value})["value"]
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\osanda\AppData\Local\Programs\Python\Python314\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 432, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\osanda\AppData\Local\Programs\Python\Python314\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.InvalidSessionIdException: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x74f3e3
+	0x74f424
+	0x541ece
+	0x57f5a7
+	0x5aecd6
+	0x5aa792
+	0x5a9da7
+	0x51526e
+	0x51580e
+	0x515ced
+	0x9a46a4
+	0x99f9a9
+	0x9bc940
+	0x7680f8
+	0x76fe4d
+	0x514ec9
+	0x514510
+	0xaf097f
+	0x75a76739
+	0x77168acf
+	0x77168a9d
+
+2026-02-19 16:01:22,454 - INFO - Opening chat: GRI ST3 MANUFACTURING
+2026-02-19 16:01:22,455 - ERROR - Failed sending 'ST3_TBM_SHIFT' to 'GRI ST3 MANUFACTURING': Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x74f3e3
+	0x74f424
+	0x541ece
+	0x57f5a7
+	0x5aecd6
+	0x5aa792
+	0x5a9da7
+	0x51526e
+	0x51580e
+	0x515ced
+	0x9a46a4
+	0x99f9a9
+	0x9bc940
+	0x7680f8
+	0x76fe4d
+	0x514ec9
+	0x514510
+	0xaf097f
+	0x75a76739
+	0x77168acf
+	0x77168a9d
+Traceback (most recent call last):
+  File "C:\Users\osanda\Downloads\whatsapp\NewBotV3.py", line 433, in run_once_cycle
+    self.send_file_as_photo(group, fp, caption=caption)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\osanda\Downloads\whatsapp\NewBotV3.py", line 383, in send_file_as_photo
+    self.open_chat(contact_name)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\osanda\Downloads\whatsapp\NewBotV3.py", line 354, in open_chat
+    search_box = WebDriverWait(self.driver, 30).until(
+        EC.presence_of_element_located((By.XPATH, "//div[@contenteditable='true'][@data-tab='3']"))
+    )
+  File "C:\Users\osanda\AppData\Local\Programs\Python\Python314\Lib\site-packages\selenium\webdriver\support\wait.py", line 112, in until
+    value = method(self._driver)
+  File "C:\Users\osanda\AppData\Local\Programs\Python\Python314\Lib\site-packages\selenium\webdriver\support\expected_conditions.py", line 92, in _predicate
+    return driver.find_element(*locator)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\osanda\AppData\Local\Programs\Python\Python314\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 802, in find_element
+    return self.execute(Command.FIND_ELEMENT, {"using": by, "value": value})["value"]
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\osanda\AppData\Local\Programs\Python\Python314\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 432, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\osanda\AppData\Local\Programs\Python\Python314\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.InvalidSessionIdException: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x74f3e3
+	0x74f424
+	0x541ece
+	0x57f5a7
+	0x5aecd6
+	0x5aa792
+	0x5a9da7
+	0x51526e
+	0x51580e
+	0x515ced
+	0x9a46a4
+	0x99f9a9
+	0x9bc940
+	0x7680f8
+	0x76fe4d
+	0x514ec9
+	0x514510
+	0xaf097f
+	0x75a76739
+	0x77168acf
+	0x77168a9d
+
+2026-02-19 16:01:22,523 - INFO - Opening chat: GRI ST3 MANUFACTURING
+2026-02-19 16:01:22,530 - ERROR - Failed sending 'ST3_Curing' to 'GRI ST3 MANUFACTURING': Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x74f3e3
+	0x74f424
+	0x541ece
+	0x57f5a7
+	0x5aecd6
+	0x5aa792
+	0x5a9da7
+	0x51526e
+	0x51580e
+	0x515ced
+	0x9a46a4
+	0x99f9a9
+	0x9bc940
+	0x7680f8
+	0x76fe4d
+	0x514ec9
+	0x514510
+	0xaf097f
+	0x75a76739
+	0x77168acf
+	0x77168a9d
+Traceback (most recent call last):
+  File "C:\Users\osanda\Downloads\whatsapp\NewBotV3.py", line 433, in run_once_cycle
+    self.send_file_as_photo(group, fp, caption=caption)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\osanda\Downloads\whatsapp\NewBotV3.py", line 383, in send_file_as_photo
+    self.open_chat(contact_name)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\osanda\Downloads\whatsapp\NewBotV3.py", line 354, in open_chat
+    search_box = WebDriverWait(self.driver, 30).until(
+        EC.presence_of_element_located((By.XPATH, "//div[@contenteditable='true'][@data-tab='3']"))
+    )
+  File "C:\Users\osanda\AppData\Local\Programs\Python\Python314\Lib\site-packages\selenium\webdriver\support\wait.py", line 112, in until
+    value = method(self._driver)
+  File "C:\Users\osanda\AppData\Local\Programs\Python\Python314\Lib\site-packages\selenium\webdriver\support\expected_conditions.py", line 92, in _predicate
+    return driver.find_element(*locator)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\osanda\AppData\Local\Programs\Python\Python314\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 802, in find_element
+    return self.execute(Command.FIND_ELEMENT, {"using": by, "value": value})["value"]
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\osanda\AppData\Local\Programs\Python\Python314\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 432, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\osanda\AppData\Local\Programs\Python\Python314\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.InvalidSessionIdException: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x74f3e3
+	0x74f424
+	0x541ece
+	0x57f5a7
+	0x5aecd6
+	0x5aa792
+	0x5a9da7
+	0x51526e
+	0x51580e
+	0x515ced
+	0x9a46a4
+	0x99f9a9
+	0x9bc940
+	0x7680f8
+	0x76fe4d
+	0x514ec9
+	0x514510
+	0xaf097f
+	0x75a76739
+	0x77168acf
+	0x77168a9d
+
+2026-02-19 16:01:22,541 - INFO - ✅ Cycle #1 completed.

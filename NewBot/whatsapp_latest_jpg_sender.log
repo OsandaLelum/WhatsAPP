@@ -1,0 +1,862 @@
+2026-02-23 10:36:22,420 - INFO - Download directory: C:\Users\osanda\Downloads
+2026-02-23 10:36:22,420 - INFO - Watch pattern: ShipCP2_*.jpg
+2026-02-23 10:36:22,421 - INFO - State file: C:\Users\osanda\Downloads\ST3-Planning\wa_sent_state.json
+2026-02-23 10:36:22,421 - INFO - Setting up Chrome...
+2026-02-23 10:36:29,378 - ERROR - Error setting up browser: Message: session not created: Chrome failed to start: crashed.
+  (session not created: DevToolsActivePort file doesn't exist)
+  (The process started from chrome location C:\Program Files\Google\Chrome\Application\chrome.exe is no longer running, so ChromeDriver is assuming that Chrome has crashed.); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0xc7f3e3
+	0xc7f424
+	0xa72090
+	0xaa7726
+	0xaa2750
+	0xaeae7f
+	0xaea697
+	0xadebb6
+	0xab0319
+	0xab10d4
+	0xed46a4
+	0xecf9a9
+	0xeec940
+	0xc980f8
+	0xc9fe4d
+	0xc87c18
+	0xc87de2
+	0xc718ea
+	0x76b26739
+	0x77de8acf
+	0x77de8a9d
+Traceback (most recent call last):
+  File "C:\Users\osanda\Downloads\ST3-Planning\CPShipBot.py", line 360, in setup_browser
+    self.driver = webdriver.Chrome(service=service, options=chrome_options)
+                  ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\osanda\AppData\Local\Programs\Python\Python314\Lib\site-packages\selenium\webdriver\chrome\webdriver.py", line 45, in __init__
+    super().__init__(
+    ~~~~~~~~~~~~~~~~^
+        browser_name=DesiredCapabilities.CHROME["browserName"],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+        keep_alive=keep_alive,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\osanda\AppData\Local\Programs\Python\Python314\Lib\site-packages\selenium\webdriver\chromium\webdriver.py", line 66, in __init__
+    super().__init__(command_executor=executor, options=self.options)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\osanda\AppData\Local\Programs\Python\Python314\Lib\site-packages\selenium\webdriver\common\webdriver.py", line 25, in __init__
+    super().__init__(*args, **kwargs)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\osanda\AppData\Local\Programs\Python\Python314\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 257, in __init__
+    self.start_session(capabilities)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\osanda\AppData\Local\Programs\Python\Python314\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 352, in start_session
+    response = self.execute(Command.NEW_SESSION, caps)["value"]
+               ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\osanda\AppData\Local\Programs\Python\Python314\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 432, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\osanda\AppData\Local\Programs\Python\Python314\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.SessionNotCreatedException: Message: session not created: Chrome failed to start: crashed.
+  (session not created: DevToolsActivePort file doesn't exist)
+  (The process started from chrome location C:\Program Files\Google\Chrome\Application\chrome.exe is no longer running, so ChromeDriver is assuming that Chrome has crashed.); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0xc7f3e3
+	0xc7f424
+	0xa72090
+	0xaa7726
+	0xaa2750
+	0xaeae7f
+	0xaea697
+	0xadebb6
+	0xab0319
+	0xab10d4
+	0xed46a4
+	0xecf9a9
+	0xeec940
+	0xc980f8
+	0xc9fe4d
+	0xc87c18
+	0xc87de2
+	0xc718ea
+	0x76b26739
+	0x77de8acf
+	0x77de8a9d
+
+2026-02-23 10:36:29,408 - ERROR - Failed to setup browser. Exiting...
+2026-02-23 10:37:47,637 - INFO - Download directory: C:\Users\osanda\Downloads
+2026-02-23 10:37:47,638 - INFO - Watch pattern: ShipCP2_*.jpg
+2026-02-23 10:37:47,638 - INFO - State file: C:\Users\osanda\Downloads\ST3-Planning\wa_sent_state.json
+2026-02-23 10:37:47,640 - INFO - Setting up Chrome...
+2026-02-23 10:38:25,946 - INFO - WhatsApp Web loaded successfully.
+2026-02-23 10:38:25,949 - INFO - Started watch loop.
+2026-02-23 10:38:25,957 - INFO - Found new latest file: C:\Users\osanda\Downloads\ShipCP2_20260223_1029.jpg
+2026-02-23 10:38:29,141 - INFO - Opening chat: MeeeeeOsanda
+2026-02-23 10:39:34,423 - INFO - Clicked attach menu item: Photos & videos
+2026-02-23 10:39:34,565 - INFO - Selected image (waiting for media preview)...
+2026-02-23 10:39:51,599 - INFO - ✅ Sent PHOTO to 'MeeeeeOsanda': ShipCP2_20260223_1029.jpg
+2026-02-23 10:39:55,775 - INFO - ✅ Sent follow-up message to 'MeeeeeOsanda'
+2026-02-23 10:39:55,777 - INFO - ✅ Marked as sent (no duplicates): ShipCP2_20260223_1029.jpg
+2026-02-23 10:39:55,778 - INFO - Cycle done. Sent: ShipCP2_20260223_1029.jpg
+2026-02-23 10:40:05,785 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:40:15,798 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:40:25,807 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:40:35,814 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:40:45,821 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:40:55,828 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:41:05,835 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:41:15,842 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:41:25,857 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:41:35,869 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:41:45,880 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:41:55,887 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:42:05,894 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:42:15,907 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:42:25,913 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:42:35,920 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:42:45,930 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:42:55,937 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:43:05,949 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:43:15,959 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:43:25,978 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:43:35,985 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:43:45,995 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:43:56,008 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:44:06,019 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:44:16,026 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:44:26,039 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:44:36,050 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:44:46,057 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:44:56,063 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:45:06,070 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:45:16,078 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:45:26,088 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:45:36,095 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:45:46,102 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:45:56,110 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:46:06,120 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:46:16,137 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:46:26,144 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:46:36,151 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:46:46,158 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:46:56,165 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:47:06,172 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:47:16,180 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:47:26,187 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:47:36,193 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:47:46,200 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:47:56,210 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:48:06,217 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:48:16,229 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:48:26,236 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:48:36,243 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:48:46,251 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:48:56,257 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:49:06,264 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:49:16,277 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:49:26,284 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:49:36,290 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:49:46,297 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:49:56,309 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:50:06,316 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:50:16,328 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:50:26,337 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:50:36,344 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:50:46,351 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:50:56,359 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:51:06,366 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:51:16,373 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:51:26,380 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:51:36,387 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:51:46,395 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:51:56,402 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:52:06,418 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:52:16,430 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:52:26,441 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:52:36,451 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:52:46,458 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:52:56,465 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:53:06,472 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:53:16,486 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:53:26,493 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:53:36,509 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:53:46,519 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:53:56,530 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:54:06,541 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:54:16,548 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:54:26,560 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:54:36,571 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:54:46,585 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:54:56,599 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:55:06,606 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:55:16,620 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:55:26,626 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:55:36,639 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:55:46,652 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:55:56,658 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:56:06,667 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:56:16,675 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:56:26,682 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:56:36,689 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:56:46,696 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:56:56,702 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:57:06,719 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:57:16,727 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:57:26,733 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:57:36,749 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:57:46,761 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:57:56,770 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:58:06,788 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:58:16,801 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:58:26,818 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:58:36,831 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:58:46,840 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:58:56,847 - INFO - Latest file already sent (skip): ShipCP2_20260223_1029.jpg
+2026-02-23 10:59:06,854 - INFO - Found new latest file: C:\Users\osanda\Downloads\ShipCP2_20260223_1059.jpg
+2026-02-23 10:59:09,867 - INFO - Opening chat: MeeeeeOsanda
+2026-02-23 11:00:15,334 - INFO - Clicked attach menu item: Photos & videos
+2026-02-23 11:00:15,452 - INFO - Selected image (waiting for media preview)...
+2026-02-23 11:00:31,630 - INFO - ✅ Sent PHOTO to 'MeeeeeOsanda': ShipCP2_20260223_1059.jpg
+2026-02-23 11:00:35,675 - INFO - ✅ Sent follow-up message to 'MeeeeeOsanda'
+2026-02-23 11:00:35,677 - INFO - ✅ Marked as sent (no duplicates): ShipCP2_20260223_1059.jpg
+2026-02-23 11:00:35,677 - INFO - Cycle done. Sent: ShipCP2_20260223_1059.jpg
+2026-02-23 11:00:45,691 - INFO - Latest file already sent (skip): ShipCP2_20260223_1059.jpg
+2026-02-23 11:00:55,698 - INFO - Latest file already sent (skip): ShipCP2_20260223_1059.jpg
+2026-02-23 11:01:05,705 - INFO - Latest file already sent (skip): ShipCP2_20260223_1059.jpg
+2026-02-23 11:01:15,720 - INFO - Latest file already sent (skip): ShipCP2_20260223_1059.jpg
+2026-02-23 11:01:25,729 - INFO - Latest file already sent (skip): ShipCP2_20260223_1059.jpg
+2026-02-23 11:01:35,736 - INFO - Latest file already sent (skip): ShipCP2_20260223_1059.jpg
+2026-02-23 11:01:45,744 - INFO - Latest file already sent (skip): ShipCP2_20260223_1059.jpg
+2026-02-23 11:01:55,753 - INFO - Latest file already sent (skip): ShipCP2_20260223_1059.jpg
+2026-02-23 11:02:05,769 - INFO - Latest file already sent (skip): ShipCP2_20260223_1059.jpg
+2026-02-23 11:02:15,777 - INFO - Latest file already sent (skip): ShipCP2_20260223_1059.jpg
+2026-02-23 11:02:25,790 - INFO - Latest file already sent (skip): ShipCP2_20260223_1059.jpg
+2026-02-23 11:02:35,801 - INFO - Latest file already sent (skip): ShipCP2_20260223_1059.jpg
+2026-02-23 11:02:45,808 - INFO - Latest file already sent (skip): ShipCP2_20260223_1059.jpg
+2026-02-23 11:02:55,821 - INFO - Latest file already sent (skip): ShipCP2_20260223_1059.jpg
+2026-02-23 11:03:05,828 - INFO - Found new latest file: C:\Users\osanda\Downloads\ShipCP2_20260223_1103.jpg
+2026-02-23 11:03:08,905 - INFO - Opening chat: MeeeeeOsanda
+2026-02-23 11:04:14,728 - INFO - Clicked attach menu item: Photos & videos
+2026-02-23 11:04:14,985 - INFO - Selected image (waiting for media preview)...
+2026-02-23 11:06:03,958 - ERROR - Error during processing: Send button not found
+Traceback (most recent call last):
+  File "C:\Users\osanda\Downloads\ST3-Planning\CPShipBot.py", line 516, in run
+    sent, path = self.process_latest_file_once()
+                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\osanda\Downloads\ST3-Planning\CPShipBot.py", line 491, in process_latest_file_once
+    self.send_file_as_photo_and_message(group, latest)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\osanda\Downloads\ST3-Planning\CPShipBot.py", line 435, in send_file_as_photo_and_message
+    raise RuntimeError("Send button not found")
+RuntimeError: Send button not found
+2026-02-23 11:06:13,970 - INFO - Found new latest file: C:\Users\osanda\Downloads\ShipCP2_20260223_1103.jpg
+2026-02-23 11:06:16,976 - INFO - Opening chat: MeeeeeOsanda
+2026-02-23 11:07:21,962 - INFO - Clicked attach menu item: Photos & videos
+2026-02-23 11:07:22,087 - INFO - Selected image (waiting for media preview)...
+2026-02-23 11:07:38,767 - INFO - ✅ Sent PHOTO to 'MeeeeeOsanda': ShipCP2_20260223_1103.jpg
+2026-02-23 11:07:42,606 - INFO - ✅ Sent follow-up message to 'MeeeeeOsanda'
+2026-02-23 11:07:42,608 - INFO - ✅ Marked as sent (no duplicates): ShipCP2_20260223_1103.jpg
+2026-02-23 11:07:42,609 - INFO - Cycle done. Sent: ShipCP2_20260223_1103.jpg
+2026-02-23 11:07:52,619 - INFO - Latest file already sent (skip): ShipCP2_20260223_1103.jpg
+2026-02-23 11:08:02,626 - INFO - Latest file already sent (skip): ShipCP2_20260223_1103.jpg
+2026-02-23 11:08:12,634 - INFO - Latest file already sent (skip): ShipCP2_20260223_1103.jpg
+2026-02-23 11:08:22,640 - INFO - Latest file already sent (skip): ShipCP2_20260223_1103.jpg
+2026-02-23 11:08:32,647 - INFO - Latest file already sent (skip): ShipCP2_20260223_1103.jpg
+2026-02-23 11:08:42,661 - INFO - Latest file already sent (skip): ShipCP2_20260223_1103.jpg
+2026-02-23 11:08:52,673 - INFO - Latest file already sent (skip): ShipCP2_20260223_1103.jpg
+2026-02-23 11:09:02,685 - INFO - Latest file already sent (skip): ShipCP2_20260223_1103.jpg
+2026-02-23 11:09:12,700 - INFO - Latest file already sent (skip): ShipCP2_20260223_1103.jpg
+2026-02-23 11:09:22,707 - INFO - Latest file already sent (skip): ShipCP2_20260223_1103.jpg
+2026-02-23 11:09:32,719 - INFO - Latest file already sent (skip): ShipCP2_20260223_1103.jpg
+2026-02-23 11:09:42,732 - INFO - Latest file already sent (skip): ShipCP2_20260223_1103.jpg
+2026-02-23 11:09:52,742 - INFO - Latest file already sent (skip): ShipCP2_20260223_1103.jpg
+2026-02-23 11:10:02,753 - INFO - Latest file already sent (skip): ShipCP2_20260223_1103.jpg
+2026-02-23 11:10:12,770 - INFO - Latest file already sent (skip): ShipCP2_20260223_1103.jpg
+2026-02-23 11:10:22,782 - INFO - Latest file already sent (skip): ShipCP2_20260223_1103.jpg
+2026-02-23 11:10:32,793 - INFO - Latest file already sent (skip): ShipCP2_20260223_1103.jpg
+2026-02-23 11:10:42,801 - INFO - Latest file already sent (skip): ShipCP2_20260223_1103.jpg
+2026-02-23 11:10:52,808 - INFO - Found new latest file: C:\Users\osanda\Downloads\ShipCP2_20260223_1110.jpg
+2026-02-23 11:10:55,821 - INFO - Opening chat: MeeeeeOsanda
+2026-02-23 11:12:00,769 - INFO - Clicked attach menu item: Photos & videos
+2026-02-23 11:12:00,876 - INFO - Selected image (waiting for media preview)...
+2026-02-23 11:12:17,912 - INFO - ✅ Sent PHOTO to 'MeeeeeOsanda': ShipCP2_20260223_1110.jpg
+2026-02-23 11:12:21,770 - INFO - ✅ Sent follow-up message to 'MeeeeeOsanda'
+2026-02-23 11:12:21,772 - INFO - ✅ Marked as sent (no duplicates): ShipCP2_20260223_1110.jpg
+2026-02-23 11:12:21,773 - INFO - Cycle done. Sent: ShipCP2_20260223_1110.jpg
+2026-02-23 11:12:31,779 - INFO - Latest file already sent (skip): ShipCP2_20260223_1110.jpg
+2026-02-23 11:12:41,786 - INFO - Latest file already sent (skip): ShipCP2_20260223_1110.jpg
+2026-02-23 11:12:51,794 - INFO - Latest file already sent (skip): ShipCP2_20260223_1110.jpg
+2026-02-23 11:13:01,804 - INFO - Latest file already sent (skip): ShipCP2_20260223_1110.jpg
+2026-02-23 11:13:11,810 - INFO - Latest file already sent (skip): ShipCP2_20260223_1110.jpg
+2026-02-23 11:13:21,817 - INFO - Latest file already sent (skip): ShipCP2_20260223_1110.jpg
+2026-02-23 11:13:31,823 - INFO - Latest file already sent (skip): ShipCP2_20260223_1110.jpg
+2026-02-23 11:13:41,830 - INFO - Latest file already sent (skip): ShipCP2_20260223_1110.jpg
+2026-02-23 11:13:51,856 - INFO - Latest file already sent (skip): ShipCP2_20260223_1110.jpg
+2026-02-23 11:14:01,863 - INFO - Latest file already sent (skip): ShipCP2_20260223_1110.jpg
+2026-02-23 11:14:11,870 - INFO - Latest file already sent (skip): ShipCP2_20260223_1110.jpg
+2026-02-23 11:14:21,878 - INFO - Latest file already sent (skip): ShipCP2_20260223_1110.jpg
+2026-02-23 11:14:31,886 - INFO - Latest file already sent (skip): ShipCP2_20260223_1110.jpg
+2026-02-23 11:14:41,892 - INFO - Latest file already sent (skip): ShipCP2_20260223_1110.jpg
+2026-02-23 11:14:51,909 - INFO - Latest file already sent (skip): ShipCP2_20260223_1110.jpg
+2026-02-23 11:15:01,925 - INFO - Latest file already sent (skip): ShipCP2_20260223_1110.jpg
+2026-02-23 11:15:11,933 - INFO - Latest file already sent (skip): ShipCP2_20260223_1110.jpg
+2026-02-23 11:15:21,940 - INFO - Latest file already sent (skip): ShipCP2_20260223_1110.jpg
+2026-02-23 11:15:31,951 - INFO - Latest file already sent (skip): ShipCP2_20260223_1110.jpg
+2026-02-23 11:15:41,960 - INFO - Latest file already sent (skip): ShipCP2_20260223_1110.jpg
+2026-02-23 11:15:51,967 - INFO - Latest file already sent (skip): ShipCP2_20260223_1110.jpg
+2026-02-23 11:16:01,975 - INFO - Latest file already sent (skip): ShipCP2_20260223_1110.jpg
+2026-02-23 11:16:11,984 - INFO - Latest file already sent (skip): ShipCP2_20260223_1110.jpg
+2026-02-23 11:16:21,995 - INFO - Latest file already sent (skip): ShipCP2_20260223_1110.jpg
+2026-02-23 11:16:32,015 - INFO - Latest file already sent (skip): ShipCP2_20260223_1110.jpg
+2026-02-23 11:16:42,030 - INFO - Latest file already sent (skip): ShipCP2_20260223_1110.jpg
+2026-02-23 11:16:52,036 - INFO - Latest file already sent (skip): ShipCP2_20260223_1110.jpg
+2026-02-23 11:17:02,043 - INFO - Latest file already sent (skip): ShipCP2_20260223_1110.jpg
+2026-02-23 11:17:12,050 - INFO - Found new latest file: C:\Users\osanda\Downloads\ShipCP2_20260223_1117.jpg
+2026-02-23 11:17:15,057 - INFO - Opening chat: MeeeeeOsanda
+2026-02-23 11:18:20,378 - INFO - Clicked attach menu item: Photos & videos
+2026-02-23 11:18:20,537 - INFO - Selected image (waiting for media preview)...
+2026-02-23 11:18:38,421 - INFO - ✅ Sent PHOTO to 'MeeeeeOsanda': ShipCP2_20260223_1117.jpg
+2026-02-23 11:18:42,270 - INFO - ✅ Sent follow-up message to 'MeeeeeOsanda'
+2026-02-23 11:18:42,272 - INFO - ✅ Marked as sent (no duplicates): ShipCP2_20260223_1117.jpg
+2026-02-23 11:18:42,272 - INFO - Cycle done. Sent: ShipCP2_20260223_1117.jpg
+2026-02-23 11:18:52,279 - INFO - Latest file already sent (skip): ShipCP2_20260223_1117.jpg
+2026-02-23 11:19:02,292 - INFO - Latest file already sent (skip): ShipCP2_20260223_1117.jpg
+2026-02-23 11:19:12,304 - INFO - Latest file already sent (skip): ShipCP2_20260223_1117.jpg
+2026-02-23 11:19:22,318 - INFO - Latest file already sent (skip): ShipCP2_20260223_1117.jpg
+2026-02-23 11:19:32,326 - INFO - Latest file already sent (skip): ShipCP2_20260223_1117.jpg
+2026-02-23 11:19:42,342 - INFO - Latest file already sent (skip): ShipCP2_20260223_1117.jpg
+2026-02-23 11:19:52,354 - INFO - Latest file already sent (skip): ShipCP2_20260223_1117.jpg
+2026-02-23 11:20:02,362 - INFO - Latest file already sent (skip): ShipCP2_20260223_1117.jpg
+2026-02-23 11:20:12,369 - INFO - Found new latest file: C:\Users\osanda\Downloads\ShipCP2_20260223_1120.jpg
+2026-02-23 11:20:15,407 - INFO - Opening chat: MeeeeeOsanda
+2026-02-23 11:21:20,490 - INFO - Clicked attach menu item: Photos & videos
+2026-02-23 11:21:20,597 - INFO - Selected image (waiting for media preview)...
+2026-02-23 11:21:38,628 - INFO - ✅ Sent PHOTO to 'MeeeeeOsanda': ShipCP2_20260223_1120.jpg
+2026-02-23 11:21:42,609 - INFO - ✅ Sent follow-up message to 'MeeeeeOsanda'
+2026-02-23 11:21:42,611 - INFO - ✅ Marked as sent (no duplicates): ShipCP2_20260223_1120.jpg
+2026-02-23 11:21:42,612 - INFO - Cycle done. Sent: ShipCP2_20260223_1120.jpg
+2026-02-23 11:21:52,619 - INFO - Latest file already sent (skip): ShipCP2_20260223_1120.jpg
+2026-02-23 11:22:02,626 - INFO - Latest file already sent (skip): ShipCP2_20260223_1120.jpg
+2026-02-23 11:22:12,641 - INFO - Latest file already sent (skip): ShipCP2_20260223_1120.jpg
+2026-02-23 11:22:22,653 - INFO - Latest file already sent (skip): ShipCP2_20260223_1120.jpg
+2026-02-23 11:22:32,664 - INFO - Latest file already sent (skip): ShipCP2_20260223_1120.jpg
+2026-02-23 11:22:42,674 - INFO - Latest file already sent (skip): ShipCP2_20260223_1120.jpg
+2026-02-23 11:22:52,684 - INFO - Latest file already sent (skip): ShipCP2_20260223_1120.jpg
+2026-02-23 11:23:02,694 - INFO - Latest file already sent (skip): ShipCP2_20260223_1120.jpg
+2026-02-23 11:23:12,701 - INFO - Latest file already sent (skip): ShipCP2_20260223_1120.jpg
+2026-02-23 11:23:22,713 - INFO - Latest file already sent (skip): ShipCP2_20260223_1120.jpg
+2026-02-23 11:23:32,725 - INFO - Latest file already sent (skip): ShipCP2_20260223_1120.jpg
+2026-02-23 11:23:42,739 - INFO - Latest file already sent (skip): ShipCP2_20260223_1120.jpg
+2026-02-23 11:23:52,746 - INFO - Latest file already sent (skip): ShipCP2_20260223_1120.jpg
+2026-02-23 11:24:02,752 - INFO - Latest file already sent (skip): ShipCP2_20260223_1120.jpg
+2026-02-23 11:24:12,761 - INFO - Found new latest file: C:\Users\osanda\Downloads\ShipCP2_20260223_1124.jpg
+2026-02-23 11:24:15,776 - INFO - Opening chat: MeeeeeOsanda
+2026-02-23 11:25:20,534 - INFO - Clicked attach menu item: Photos & videos
+2026-02-23 11:25:20,727 - INFO - Selected image (waiting for media preview)...
+2026-02-23 11:25:38,537 - INFO - ✅ Sent PHOTO to 'MeeeeeOsanda': ShipCP2_20260223_1124.jpg
+2026-02-23 11:25:42,534 - INFO - ✅ Sent follow-up message to 'MeeeeeOsanda'
+2026-02-23 11:25:42,535 - INFO - ✅ Marked as sent (no duplicates): ShipCP2_20260223_1124.jpg
+2026-02-23 11:25:42,536 - INFO - Cycle done. Sent: ShipCP2_20260223_1124.jpg
+2026-02-23 11:25:52,543 - INFO - Found new latest file: C:\Users\osanda\Downloads\ShipCP2_20260223_1124 (1).jpg
+2026-02-23 11:25:55,555 - INFO - Opening chat: MeeeeeOsanda
+2026-02-23 11:27:00,537 - INFO - Clicked attach menu item: Photos & videos
+2026-02-23 11:27:00,658 - INFO - Selected image (waiting for media preview)...
+2026-02-23 11:27:18,705 - INFO - ✅ Sent PHOTO to 'MeeeeeOsanda': ShipCP2_20260223_1124 (1).jpg
+2026-02-23 11:27:22,693 - INFO - ✅ Sent follow-up message to 'MeeeeeOsanda'
+2026-02-23 11:27:22,695 - INFO - ✅ Marked as sent (no duplicates): ShipCP2_20260223_1124 (1).jpg
+2026-02-23 11:27:22,695 - INFO - Cycle done. Sent: ShipCP2_20260223_1124 (1).jpg
+2026-02-23 11:27:32,703 - INFO - Latest file already sent (skip): ShipCP2_20260223_1124 (1).jpg
+2026-02-23 11:27:42,715 - INFO - Latest file already sent (skip): ShipCP2_20260223_1124 (1).jpg
+2026-02-23 11:27:52,729 - INFO - Latest file already sent (skip): ShipCP2_20260223_1124 (1).jpg
+2026-02-23 11:28:02,736 - INFO - Latest file already sent (skip): ShipCP2_20260223_1124 (1).jpg
+2026-02-23 11:28:12,745 - INFO - Found new latest file: C:\Users\osanda\Downloads\ShipCP2_20260223_1128.jpg
+2026-02-23 11:28:15,752 - INFO - Opening chat: MeeeeeOsanda
+2026-02-23 11:29:20,752 - INFO - Clicked attach menu item: Photos & videos
+2026-02-23 11:29:20,857 - INFO - Selected image (waiting for media preview)...
+2026-02-23 11:29:38,839 - INFO - ✅ Sent PHOTO to 'MeeeeeOsanda': ShipCP2_20260223_1128.jpg
+2026-02-23 11:29:42,677 - INFO - ✅ Sent follow-up message to 'MeeeeeOsanda'
+2026-02-23 11:29:42,679 - INFO - ✅ Marked as sent (no duplicates): ShipCP2_20260223_1128.jpg
+2026-02-23 11:29:42,680 - INFO - Cycle done. Sent: ShipCP2_20260223_1128.jpg
+2026-02-23 11:29:52,690 - INFO - Found new latest file: C:\Users\osanda\Downloads\ShipCP2_20260223_1129.jpg
+2026-02-23 11:29:55,695 - INFO - Opening chat: MeeeeeOsanda
+2026-02-23 11:31:01,034 - INFO - Clicked attach menu item: Photos & videos
+2026-02-23 11:31:01,143 - INFO - Selected image (waiting for media preview)...
+2026-02-23 11:31:18,963 - INFO - ✅ Sent PHOTO to 'MeeeeeOsanda': ShipCP2_20260223_1129.jpg
+2026-02-23 11:31:22,899 - INFO - ✅ Sent follow-up message to 'MeeeeeOsanda'
+2026-02-23 11:31:22,901 - INFO - ✅ Marked as sent (no duplicates): ShipCP2_20260223_1129.jpg
+2026-02-23 11:31:22,901 - INFO - Cycle done. Sent: ShipCP2_20260223_1129.jpg
+2026-02-23 11:31:32,909 - INFO - Found new latest file: C:\Users\osanda\Downloads\ShipCP2_20260223_1130 (1).jpg
+2026-02-23 11:31:35,914 - INFO - Opening chat: MeeeeeOsanda
+2026-02-23 11:32:41,076 - INFO - Clicked attach menu item: Photos & videos
+2026-02-23 11:32:41,191 - INFO - Selected image (waiting for media preview)...
+2026-02-23 11:32:58,369 - INFO - ✅ Sent PHOTO to 'MeeeeeOsanda': ShipCP2_20260223_1130 (1).jpg
+2026-02-23 11:33:02,310 - INFO - ✅ Sent follow-up message to 'MeeeeeOsanda'
+2026-02-23 11:33:02,312 - INFO - ✅ Marked as sent (no duplicates): ShipCP2_20260223_1130 (1).jpg
+2026-02-23 11:33:02,312 - INFO - Cycle done. Sent: ShipCP2_20260223_1130 (1).jpg
+2026-02-23 11:33:12,320 - INFO - Found new latest file: C:\Users\osanda\Downloads\ShipCP2_20260223_1132.jpg
+2026-02-23 11:33:15,330 - INFO - Opening chat: MeeeeeOsanda
+2026-02-23 11:34:20,357 - INFO - Clicked attach menu item: Photos & videos
+2026-02-23 11:34:20,475 - INFO - Selected image (waiting for media preview)...
+2026-02-23 11:34:37,626 - INFO - ✅ Sent PHOTO to 'MeeeeeOsanda': ShipCP2_20260223_1132.jpg
+2026-02-23 11:34:41,578 - INFO - ✅ Sent follow-up message to 'MeeeeeOsanda'
+2026-02-23 11:34:41,580 - INFO - ✅ Marked as sent (no duplicates): ShipCP2_20260223_1132.jpg
+2026-02-23 11:34:41,580 - INFO - Cycle done. Sent: ShipCP2_20260223_1132.jpg
+2026-02-23 11:34:51,588 - INFO - Found new latest file: C:\Users\osanda\Downloads\ShipCP2_20260223_1133.jpg
+2026-02-23 11:34:54,593 - INFO - Opening chat: MeeeeeOsanda
+2026-02-23 11:35:59,946 - INFO - Clicked attach menu item: Photos & videos
+2026-02-23 11:36:00,073 - INFO - Selected image (waiting for media preview)...
+2026-02-23 11:36:17,337 - INFO - ✅ Sent PHOTO to 'MeeeeeOsanda': ShipCP2_20260223_1133.jpg
+2026-02-23 11:36:21,254 - INFO - ✅ Sent follow-up message to 'MeeeeeOsanda'
+2026-02-23 11:36:21,256 - INFO - ✅ Marked as sent (no duplicates): ShipCP2_20260223_1133.jpg
+2026-02-23 11:36:21,256 - INFO - Cycle done. Sent: ShipCP2_20260223_1133.jpg
+2026-02-23 11:36:31,264 - INFO - Latest file already sent (skip): ShipCP2_20260223_1133.jpg
+2026-02-23 11:36:41,272 - INFO - Latest file already sent (skip): ShipCP2_20260223_1133.jpg
+2026-02-23 11:36:51,278 - INFO - Latest file already sent (skip): ShipCP2_20260223_1133.jpg
+2026-02-23 11:37:01,294 - INFO - Latest file already sent (skip): ShipCP2_20260223_1133.jpg
+2026-02-23 11:37:11,302 - INFO - Latest file already sent (skip): ShipCP2_20260223_1133.jpg
+2026-02-23 11:37:21,309 - INFO - Latest file already sent (skip): ShipCP2_20260223_1133.jpg
+2026-02-23 11:37:31,324 - INFO - Latest file already sent (skip): ShipCP2_20260223_1133.jpg
+2026-02-23 11:37:41,336 - INFO - Latest file already sent (skip): ShipCP2_20260223_1133.jpg
+2026-02-23 11:37:51,353 - INFO - Latest file already sent (skip): ShipCP2_20260223_1133.jpg
+2026-02-23 11:38:01,361 - INFO - Latest file already sent (skip): ShipCP2_20260223_1133.jpg
+2026-02-23 11:38:11,369 - INFO - Found new latest file: C:\Users\osanda\Downloads\ShipCP2_20260223_1138.jpg
+2026-02-23 11:38:14,377 - INFO - Opening chat: MeeeeeOsanda
+2026-02-23 11:39:19,141 - INFO - Clicked attach menu item: Photos & videos
+2026-02-23 11:39:19,283 - INFO - Selected image (waiting for media preview)...
+2026-02-23 11:39:35,977 - INFO - ✅ Sent PHOTO to 'MeeeeeOsanda': ShipCP2_20260223_1138.jpg
+2026-02-23 11:39:40,006 - INFO - ✅ Sent follow-up message to 'MeeeeeOsanda'
+2026-02-23 11:39:40,008 - INFO - ✅ Marked as sent (no duplicates): ShipCP2_20260223_1138.jpg
+2026-02-23 11:39:40,008 - INFO - Cycle done. Sent: ShipCP2_20260223_1138.jpg
+2026-02-23 11:39:50,016 - INFO - Latest file already sent (skip): ShipCP2_20260223_1138.jpg
+2026-02-23 11:40:00,023 - INFO - Latest file already sent (skip): ShipCP2_20260223_1138.jpg
+2026-02-23 11:40:10,036 - INFO - Latest file already sent (skip): ShipCP2_20260223_1138.jpg
+2026-02-23 11:40:20,057 - INFO - Latest file already sent (skip): ShipCP2_20260223_1138.jpg
+2026-02-23 11:40:30,073 - INFO - Latest file already sent (skip): ShipCP2_20260223_1138.jpg
+2026-02-23 11:40:40,081 - INFO - Latest file already sent (skip): ShipCP2_20260223_1138.jpg
+2026-02-23 11:40:50,089 - INFO - Latest file already sent (skip): ShipCP2_20260223_1138.jpg
+2026-02-23 11:41:00,097 - INFO - Latest file already sent (skip): ShipCP2_20260223_1138.jpg
+2026-02-23 11:41:10,114 - INFO - Latest file already sent (skip): ShipCP2_20260223_1138.jpg
+2026-02-23 11:41:20,123 - INFO - Latest file already sent (skip): ShipCP2_20260223_1138.jpg
+2026-02-23 11:41:30,130 - INFO - Latest file already sent (skip): ShipCP2_20260223_1138.jpg
+2026-02-23 11:41:40,145 - INFO - Latest file already sent (skip): ShipCP2_20260223_1138.jpg
+2026-02-23 11:41:50,156 - INFO - Latest file already sent (skip): ShipCP2_20260223_1138.jpg
+2026-02-23 11:42:00,173 - INFO - Latest file already sent (skip): ShipCP2_20260223_1138.jpg
+2026-02-23 11:42:10,186 - INFO - Latest file already sent (skip): ShipCP2_20260223_1138.jpg
+2026-02-23 11:42:20,197 - INFO - Latest file already sent (skip): ShipCP2_20260223_1138.jpg
+2026-02-23 11:42:30,214 - INFO - Latest file already sent (skip): ShipCP2_20260223_1138.jpg
+2026-02-23 11:42:40,221 - INFO - Latest file already sent (skip): ShipCP2_20260223_1138.jpg
+2026-02-23 11:42:50,228 - INFO - Latest file already sent (skip): ShipCP2_20260223_1138.jpg
+2026-02-23 11:43:00,236 - INFO - Latest file already sent (skip): ShipCP2_20260223_1138.jpg
+2026-02-23 11:43:10,247 - INFO - Latest file already sent (skip): ShipCP2_20260223_1138.jpg
+2026-02-23 11:43:20,264 - INFO - Latest file already sent (skip): ShipCP2_20260223_1138.jpg
+2026-02-23 11:43:30,276 - INFO - Latest file already sent (skip): ShipCP2_20260223_1138.jpg
+2026-02-23 11:43:40,287 - INFO - Latest file already sent (skip): ShipCP2_20260223_1138.jpg
+2026-02-23 11:43:50,304 - INFO - Latest file already sent (skip): ShipCP2_20260223_1138.jpg
+2026-02-23 11:44:00,316 - INFO - Latest file already sent (skip): ShipCP2_20260223_1138.jpg
+2026-02-23 11:44:10,324 - INFO - Latest file already sent (skip): ShipCP2_20260223_1138.jpg
+2026-02-23 11:44:20,336 - INFO - Latest file already sent (skip): ShipCP2_20260223_1138.jpg
+2026-02-23 11:44:30,345 - INFO - Latest file already sent (skip): ShipCP2_20260223_1138.jpg
+2026-02-23 11:44:40,357 - INFO - Latest file already sent (skip): ShipCP2_20260223_1138.jpg
+2026-02-23 11:44:50,375 - INFO - Latest file already sent (skip): ShipCP2_20260223_1138.jpg
+2026-02-23 11:45:00,385 - INFO - Latest file already sent (skip): ShipCP2_20260223_1138.jpg
+2026-02-23 11:45:10,400 - INFO - Latest file already sent (skip): ShipCP2_20260223_1138.jpg
+2026-02-23 11:45:20,414 - INFO - Latest file already sent (skip): ShipCP2_20260223_1138.jpg
+2026-02-23 11:45:30,426 - INFO - Latest file already sent (skip): ShipCP2_20260223_1138.jpg
+2026-02-23 11:45:40,444 - INFO - Latest file already sent (skip): ShipCP2_20260223_1138.jpg
+2026-02-23 11:45:50,463 - INFO - Latest file already sent (skip): ShipCP2_20260223_1138.jpg
+2026-02-23 11:46:00,483 - INFO - Latest file already sent (skip): ShipCP2_20260223_1138.jpg
+2026-02-23 11:46:10,496 - INFO - Latest file already sent (skip): ShipCP2_20260223_1138.jpg
+2026-02-23 11:46:20,514 - INFO - Latest file already sent (skip): ShipCP2_20260223_1138.jpg
+2026-02-23 11:46:30,525 - INFO - Latest file already sent (skip): ShipCP2_20260223_1138.jpg
+2026-02-23 11:46:40,537 - INFO - Latest file already sent (skip): ShipCP2_20260223_1138.jpg
+2026-02-23 11:46:50,544 - INFO - Latest file already sent (skip): ShipCP2_20260223_1138.jpg
+2026-02-23 11:47:00,557 - INFO - Latest file already sent (skip): ShipCP2_20260223_1138.jpg
+2026-02-23 11:47:10,565 - INFO - Latest file already sent (skip): ShipCP2_20260223_1138.jpg
+2026-02-23 11:47:20,574 - INFO - Latest file already sent (skip): ShipCP2_20260223_1138.jpg
+2026-02-23 11:47:30,593 - INFO - Latest file already sent (skip): ShipCP2_20260223_1138.jpg
+2026-02-23 11:47:40,606 - INFO - Latest file already sent (skip): ShipCP2_20260223_1138.jpg
+2026-02-23 11:47:50,614 - INFO - Latest file already sent (skip): ShipCP2_20260223_1138.jpg
+2026-02-23 11:48:00,621 - INFO - Latest file already sent (skip): ShipCP2_20260223_1138.jpg
+2026-02-23 11:48:10,635 - INFO - Latest file already sent (skip): ShipCP2_20260223_1138.jpg
+2026-02-23 11:48:20,643 - INFO - Latest file already sent (skip): ShipCP2_20260223_1138.jpg
+2026-02-23 11:48:30,656 - INFO - Latest file already sent (skip): ShipCP2_20260223_1138.jpg
+2026-02-23 11:48:40,674 - INFO - Latest file already sent (skip): ShipCP2_20260223_1138.jpg
+2026-02-23 11:48:50,681 - INFO - Latest file already sent (skip): ShipCP2_20260223_1138.jpg
+2026-02-23 11:49:00,695 - INFO - Latest file already sent (skip): ShipCP2_20260223_1138.jpg
+2026-02-23 11:49:10,707 - INFO - Latest file already sent (skip): ShipCP2_20260223_1138.jpg
+2026-02-23 11:49:20,715 - INFO - Latest file already sent (skip): ShipCP2_20260223_1138.jpg
+2026-02-23 11:49:30,726 - INFO - Latest file already sent (skip): ShipCP2_20260223_1138.jpg
+2026-02-23 11:49:40,747 - INFO - Latest file already sent (skip): ShipCP2_20260223_1138.jpg
+2026-02-23 11:49:50,764 - INFO - Latest file already sent (skip): ShipCP2_20260223_1138.jpg
+2026-02-23 11:50:00,777 - INFO - Latest file already sent (skip): ShipCP2_20260223_1138.jpg
+2026-02-23 11:50:10,784 - INFO - Latest file already sent (skip): ShipCP2_20260223_1138.jpg
+2026-02-23 11:50:20,797 - INFO - Latest file already sent (skip): ShipCP2_20260223_1138.jpg
+2026-02-23 11:50:30,815 - INFO - Latest file already sent (skip): ShipCP2_20260223_1138.jpg
+2026-02-23 11:50:40,824 - INFO - Latest file already sent (skip): ShipCP2_20260223_1138.jpg
+2026-02-23 11:50:50,837 - INFO - Latest file already sent (skip): ShipCP2_20260223_1138.jpg
+2026-02-23 11:51:00,847 - INFO - Latest file already sent (skip): ShipCP2_20260223_1138.jpg
+2026-02-23 11:51:10,860 - INFO - Latest file already sent (skip): ShipCP2_20260223_1138.jpg
+2026-02-23 11:51:20,868 - INFO - Latest file already sent (skip): ShipCP2_20260223_1138.jpg
+2026-02-23 11:51:30,885 - INFO - Latest file already sent (skip): ShipCP2_20260223_1138.jpg
+2026-02-23 11:51:40,897 - INFO - Latest file already sent (skip): ShipCP2_20260223_1138.jpg
+2026-02-23 11:51:50,914 - INFO - Latest file already sent (skip): ShipCP2_20260223_1138.jpg
+2026-02-23 11:52:00,922 - INFO - Latest file already sent (skip): ShipCP2_20260223_1138.jpg
+2026-02-23 11:52:10,933 - INFO - Latest file already sent (skip): ShipCP2_20260223_1138.jpg
+2026-02-23 11:52:20,946 - INFO - Latest file already sent (skip): ShipCP2_20260223_1138.jpg
+2026-02-23 11:52:30,964 - INFO - Latest file already sent (skip): ShipCP2_20260223_1138.jpg
+2026-02-23 11:52:40,977 - INFO - Latest file already sent (skip): ShipCP2_20260223_1138.jpg
+2026-02-23 11:52:50,984 - INFO - Latest file already sent (skip): ShipCP2_20260223_1138.jpg
+2026-02-23 11:53:00,992 - INFO - Latest file already sent (skip): ShipCP2_20260223_1138.jpg
+2026-02-23 11:53:11,000 - INFO - Latest file already sent (skip): ShipCP2_20260223_1138.jpg
+2026-02-23 11:53:21,015 - INFO - Latest file already sent (skip): ShipCP2_20260223_1138.jpg
+2026-02-23 11:53:31,034 - INFO - Latest file already sent (skip): ShipCP2_20260223_1138.jpg
+2026-02-23 11:53:41,047 - INFO - Latest file already sent (skip): ShipCP2_20260223_1138.jpg
+2026-02-23 11:53:51,064 - INFO - Latest file already sent (skip): ShipCP2_20260223_1138.jpg
+2026-02-23 11:54:01,077 - INFO - Latest file already sent (skip): ShipCP2_20260223_1138.jpg
+2026-02-23 11:54:11,094 - INFO - Latest file already sent (skip): ShipCP2_20260223_1138.jpg
+2026-02-23 11:54:21,107 - INFO - Latest file already sent (skip): ShipCP2_20260223_1138.jpg
+2026-02-23 11:54:31,124 - INFO - Latest file already sent (skip): ShipCP2_20260223_1138.jpg
+2026-02-23 11:54:41,137 - INFO - Latest file already sent (skip): ShipCP2_20260223_1138.jpg
+2026-02-23 11:54:51,144 - INFO - Latest file already sent (skip): ShipCP2_20260223_1138.jpg
+2026-02-23 11:55:01,157 - INFO - Latest file already sent (skip): ShipCP2_20260223_1138.jpg
+2026-02-23 11:55:11,168 - INFO - Latest file already sent (skip): ShipCP2_20260223_1138.jpg
+2026-02-23 11:55:21,176 - INFO - Latest file already sent (skip): ShipCP2_20260223_1138.jpg
+2026-02-23 11:55:31,191 - INFO - Latest file already sent (skip): ShipCP2_20260223_1138.jpg
+2026-02-23 11:55:41,206 - INFO - Latest file already sent (skip): ShipCP2_20260223_1138.jpg
+2026-02-23 11:55:51,224 - INFO - Latest file already sent (skip): ShipCP2_20260223_1138.jpg
+2026-02-23 11:56:01,232 - INFO - Latest file already sent (skip): ShipCP2_20260223_1138.jpg
+2026-02-23 11:56:11,240 - INFO - Latest file already sent (skip): ShipCP2_20260223_1138.jpg
+2026-02-23 11:56:21,256 - INFO - Latest file already sent (skip): ShipCP2_20260223_1138.jpg
+2026-02-23 11:56:31,264 - INFO - Latest file already sent (skip): ShipCP2_20260223_1138.jpg
+2026-02-23 11:56:41,277 - INFO - Found new latest file: C:\Users\osanda\Downloads\ShipCP2_20260223_1156.jpg
+2026-02-23 11:56:44,299 - INFO - Opening chat: MeeeeeOsanda
+2026-02-23 11:57:49,057 - INFO - Clicked attach menu item: Photos & videos
+2026-02-23 11:57:49,173 - INFO - Selected image (waiting for media preview)...
+2026-02-23 11:58:06,773 - INFO - ✅ Sent PHOTO to 'MeeeeeOsanda': ShipCP2_20260223_1156.jpg
+2026-02-23 11:58:10,721 - INFO - ✅ Sent follow-up message to 'MeeeeeOsanda'
+2026-02-23 11:58:10,723 - INFO - ✅ Marked as sent (no duplicates): ShipCP2_20260223_1156.jpg
+2026-02-23 11:58:10,724 - INFO - Cycle done. Sent: ShipCP2_20260223_1156.jpg
+2026-02-23 11:58:20,732 - INFO - Found new latest file: C:\Users\osanda\Downloads\ShipCP2_20260223_1157.jpg
+2026-02-23 11:58:23,743 - INFO - Opening chat: MeeeeeOsanda
+2026-02-23 11:59:28,794 - INFO - Clicked attach menu item: Photos & videos
+2026-02-23 11:59:28,907 - INFO - Selected image (waiting for media preview)...
+2026-02-23 11:59:46,435 - INFO - ✅ Sent PHOTO to 'MeeeeeOsanda': ShipCP2_20260223_1157.jpg
+2026-02-23 11:59:50,416 - INFO - ✅ Sent follow-up message to 'MeeeeeOsanda'
+2026-02-23 11:59:50,418 - INFO - ✅ Marked as sent (no duplicates): ShipCP2_20260223_1157.jpg
+2026-02-23 11:59:50,418 - INFO - Cycle done. Sent: ShipCP2_20260223_1157.jpg
+2026-02-23 12:00:00,426 - INFO - Found new latest file: C:\Users\osanda\Downloads\ShipCP2_20260223_1159.jpg
+2026-02-23 12:00:03,435 - INFO - Opening chat: MeeeeeOsanda
+2026-02-23 12:01:08,756 - INFO - Clicked attach menu item: Photos & videos
+2026-02-23 12:01:08,873 - INFO - Selected image (waiting for media preview)...
+2026-02-23 12:01:26,381 - INFO - ✅ Sent PHOTO to 'MeeeeeOsanda': ShipCP2_20260223_1159.jpg
+2026-02-23 12:01:30,332 - INFO - ✅ Sent follow-up message to 'MeeeeeOsanda'
+2026-02-23 12:01:30,335 - INFO - ✅ Marked as sent (no duplicates): ShipCP2_20260223_1159.jpg
+2026-02-23 12:01:30,336 - INFO - Cycle done. Sent: ShipCP2_20260223_1159.jpg
+2026-02-23 12:01:40,344 - INFO - Latest file already sent (skip): ShipCP2_20260223_1159.jpg
+2026-02-23 12:01:50,364 - INFO - Latest file already sent (skip): ShipCP2_20260223_1159.jpg
+2026-02-23 12:02:00,377 - INFO - Latest file already sent (skip): ShipCP2_20260223_1159.jpg
+2026-02-23 12:02:10,389 - INFO - Latest file already sent (skip): ShipCP2_20260223_1159.jpg
+2026-02-23 12:02:20,397 - INFO - Latest file already sent (skip): ShipCP2_20260223_1159.jpg
+2026-02-23 12:02:30,408 - INFO - Found new latest file: C:\Users\osanda\Downloads\ShipCP2_20260223_1202.jpg
+2026-02-23 12:02:33,415 - INFO - Opening chat: MeeeeeOsanda
+2026-02-23 12:03:39,064 - INFO - Clicked attach menu item: Photos & videos
+2026-02-23 12:03:39,263 - INFO - Selected image (waiting for media preview)...
+2026-02-23 12:03:56,799 - INFO - ✅ Sent PHOTO to 'MeeeeeOsanda': ShipCP2_20260223_1202.jpg
+2026-02-23 12:04:00,730 - INFO - ✅ Sent follow-up message to 'MeeeeeOsanda'
+2026-02-23 12:04:00,732 - INFO - ✅ Marked as sent (no duplicates): ShipCP2_20260223_1202.jpg
+2026-02-23 12:04:00,733 - INFO - Cycle done. Sent: ShipCP2_20260223_1202.jpg
+2026-02-23 12:04:10,740 - INFO - Found new latest file: C:\Users\osanda\Downloads\ShipCP2_20260223_1203.jpg
+2026-02-23 12:04:13,752 - INFO - Opening chat: MeeeeeOsanda
+2026-02-23 12:05:19,325 - INFO - Clicked attach menu item: Photos & videos
+2026-02-23 12:05:19,440 - INFO - Selected image (waiting for media preview)...
+2026-02-23 12:05:37,186 - INFO - ✅ Sent PHOTO to 'MeeeeeOsanda': ShipCP2_20260223_1203.jpg
+2026-02-23 12:05:41,107 - INFO - ✅ Sent follow-up message to 'MeeeeeOsanda'
+2026-02-23 12:05:41,109 - INFO - ✅ Marked as sent (no duplicates): ShipCP2_20260223_1203.jpg
+2026-02-23 12:05:41,109 - INFO - Cycle done. Sent: ShipCP2_20260223_1203.jpg
+2026-02-23 12:05:51,118 - INFO - Latest file already sent (skip): ShipCP2_20260223_1203.jpg
+2026-02-23 12:06:01,125 - INFO - Latest file already sent (skip): ShipCP2_20260223_1203.jpg
+2026-02-23 12:06:11,138 - INFO - Latest file already sent (skip): ShipCP2_20260223_1203.jpg
+2026-02-23 12:06:21,148 - INFO - Latest file already sent (skip): ShipCP2_20260223_1203.jpg
+2026-02-23 12:06:31,156 - INFO - Latest file already sent (skip): ShipCP2_20260223_1203.jpg
+2026-02-23 12:06:41,168 - INFO - Latest file already sent (skip): ShipCP2_20260223_1203.jpg
+2026-02-23 12:06:51,176 - INFO - Latest file already sent (skip): ShipCP2_20260223_1203.jpg
+2026-02-23 12:07:01,189 - INFO - Latest file already sent (skip): ShipCP2_20260223_1203.jpg
+2026-02-23 12:07:11,197 - INFO - Latest file already sent (skip): ShipCP2_20260223_1203.jpg
+2026-02-23 12:07:21,205 - INFO - Latest file already sent (skip): ShipCP2_20260223_1203.jpg
+2026-02-23 12:07:31,218 - INFO - Latest file already sent (skip): ShipCP2_20260223_1203.jpg
+2026-02-23 12:07:41,236 - INFO - Latest file already sent (skip): ShipCP2_20260223_1203.jpg
+2026-02-23 12:07:51,244 - INFO - Latest file already sent (skip): ShipCP2_20260223_1203.jpg
+2026-02-23 12:08:01,264 - INFO - Latest file already sent (skip): ShipCP2_20260223_1203.jpg
+2026-02-23 12:08:11,278 - INFO - Latest file already sent (skip): ShipCP2_20260223_1203.jpg
+2026-02-23 12:08:21,296 - INFO - Latest file already sent (skip): ShipCP2_20260223_1203.jpg
+2026-02-23 12:08:31,308 - INFO - Latest file already sent (skip): ShipCP2_20260223_1203.jpg
+2026-02-23 12:08:41,318 - INFO - Latest file already sent (skip): ShipCP2_20260223_1203.jpg
+2026-02-23 12:08:51,336 - INFO - Latest file already sent (skip): ShipCP2_20260223_1203.jpg
+2026-02-23 12:09:01,343 - INFO - Latest file already sent (skip): ShipCP2_20260223_1203.jpg
+2026-02-23 12:09:11,357 - INFO - Latest file already sent (skip): ShipCP2_20260223_1203.jpg
+2026-02-23 12:09:21,366 - INFO - Latest file already sent (skip): ShipCP2_20260223_1203.jpg
+2026-02-23 12:09:31,379 - INFO - Latest file already sent (skip): ShipCP2_20260223_1203.jpg
+2026-02-23 12:09:41,386 - INFO - Latest file already sent (skip): ShipCP2_20260223_1203.jpg
+2026-02-23 12:09:51,394 - INFO - Latest file already sent (skip): ShipCP2_20260223_1203.jpg
+2026-02-23 12:10:01,402 - INFO - Latest file already sent (skip): ShipCP2_20260223_1203.jpg
+2026-02-23 12:10:11,417 - INFO - Latest file already sent (skip): ShipCP2_20260223_1203.jpg
+2026-02-23 12:10:21,429 - INFO - Latest file already sent (skip): ShipCP2_20260223_1203.jpg
+2026-02-23 12:10:31,438 - INFO - Latest file already sent (skip): ShipCP2_20260223_1203.jpg
+2026-02-23 12:10:41,450 - INFO - Latest file already sent (skip): ShipCP2_20260223_1203.jpg
+2026-02-23 12:10:51,466 - INFO - Latest file already sent (skip): ShipCP2_20260223_1203.jpg
+2026-02-23 12:11:01,478 - INFO - Latest file already sent (skip): ShipCP2_20260223_1203.jpg
+2026-02-23 12:11:11,486 - INFO - Latest file already sent (skip): ShipCP2_20260223_1203.jpg
+2026-02-23 12:11:21,495 - INFO - Latest file already sent (skip): ShipCP2_20260223_1203.jpg
+2026-02-23 12:11:31,502 - INFO - Latest file already sent (skip): ShipCP2_20260223_1203.jpg
+2026-02-23 12:11:41,510 - INFO - Latest file already sent (skip): ShipCP2_20260223_1203.jpg
+2026-02-23 12:11:51,524 - INFO - Latest file already sent (skip): ShipCP2_20260223_1203.jpg
+2026-02-23 12:12:01,538 - INFO - Latest file already sent (skip): ShipCP2_20260223_1203.jpg
+2026-02-23 12:12:11,546 - INFO - Latest file already sent (skip): ShipCP2_20260223_1203.jpg
+2026-02-23 12:12:21,554 - INFO - Latest file already sent (skip): ShipCP2_20260223_1203.jpg
+2026-02-23 12:12:31,562 - INFO - Latest file already sent (skip): ShipCP2_20260223_1203.jpg
+2026-02-23 12:12:41,577 - INFO - Found new latest file: C:\Users\osanda\Downloads\ShipCP2_20260223_1212.jpg
+2026-02-23 12:12:44,589 - INFO - Opening chat: MeeeeeOsanda
+2026-02-23 12:13:49,643 - INFO - Clicked attach menu item: Photos & videos
+2026-02-23 12:13:49,764 - INFO - Selected image (waiting for media preview)...
+2026-02-23 12:14:07,600 - INFO - ✅ Sent PHOTO to 'MeeeeeOsanda': ShipCP2_20260223_1212.jpg
+2026-02-23 12:14:11,537 - INFO - ✅ Sent follow-up message to 'MeeeeeOsanda'
+2026-02-23 12:14:11,540 - INFO - ✅ Marked as sent (no duplicates): ShipCP2_20260223_1212.jpg
+2026-02-23 12:14:11,540 - INFO - Cycle done. Sent: ShipCP2_20260223_1212.jpg
+2026-02-23 12:14:21,548 - INFO - Found new latest file: C:\Users\osanda\Downloads\ShipCP2_20260223_1212 (1).jpg
+2026-02-23 12:14:24,554 - INFO - Opening chat: MeeeeeOsanda
+2026-02-23 12:15:29,891 - INFO - Clicked attach menu item: Photos & videos
+2026-02-23 12:15:30,005 - INFO - Selected image (waiting for media preview)...
+2026-02-23 12:15:47,777 - INFO - ✅ Sent PHOTO to 'MeeeeeOsanda': ShipCP2_20260223_1212 (1).jpg
+2026-02-23 12:15:51,702 - INFO - ✅ Sent follow-up message to 'MeeeeeOsanda'
+2026-02-23 12:15:51,704 - INFO - ✅ Marked as sent (no duplicates): ShipCP2_20260223_1212 (1).jpg
+2026-02-23 12:15:51,705 - INFO - Cycle done. Sent: ShipCP2_20260223_1212 (1).jpg
+2026-02-23 12:16:01,712 - INFO - Latest file already sent (skip): ShipCP2_20260223_1212 (1).jpg
+2026-02-23 12:16:11,721 - INFO - Latest file already sent (skip): ShipCP2_20260223_1212 (1).jpg
+2026-02-23 12:16:21,730 - INFO - Latest file already sent (skip): ShipCP2_20260223_1212 (1).jpg
+2026-02-23 12:16:31,743 - INFO - Latest file already sent (skip): ShipCP2_20260223_1212 (1).jpg
+2026-02-23 12:16:41,752 - INFO - Latest file already sent (skip): ShipCP2_20260223_1212 (1).jpg
+2026-02-23 12:16:51,767 - INFO - Latest file already sent (skip): ShipCP2_20260223_1212 (1).jpg
+2026-02-23 12:17:01,775 - INFO - Latest file already sent (skip): ShipCP2_20260223_1212 (1).jpg
+2026-02-23 12:17:11,789 - INFO - Found new latest file: C:\Users\osanda\Downloads\ShipCP2_20260223_1217.jpg
+2026-02-23 12:17:14,799 - INFO - Opening chat: MeeeeeOsanda
+2026-02-23 12:18:20,027 - INFO - Clicked attach menu item: Photos & videos
+2026-02-23 12:18:20,144 - INFO - Selected image (waiting for media preview)...
+2026-02-23 12:18:38,193 - INFO - ✅ Sent PHOTO to 'MeeeeeOsanda': ShipCP2_20260223_1217.jpg
+2026-02-23 12:18:42,200 - INFO - ✅ Sent follow-up message to 'MeeeeeOsanda'
+2026-02-23 12:18:42,203 - INFO - ✅ Marked as sent (no duplicates): ShipCP2_20260223_1217.jpg
+2026-02-23 12:18:42,203 - INFO - Cycle done. Sent: ShipCP2_20260223_1217.jpg
+2026-02-23 12:18:52,211 - INFO - Latest file already sent (skip): ShipCP2_20260223_1217.jpg
+2026-02-23 12:19:02,224 - INFO - Latest file already sent (skip): ShipCP2_20260223_1217.jpg
+2026-02-23 12:19:12,232 - INFO - Latest file already sent (skip): ShipCP2_20260223_1217.jpg
+2026-02-23 12:19:22,240 - INFO - Latest file already sent (skip): ShipCP2_20260223_1217.jpg
+2026-02-23 12:19:32,259 - INFO - Latest file already sent (skip): ShipCP2_20260223_1217.jpg
+2026-02-23 12:19:42,277 - INFO - Latest file already sent (skip): ShipCP2_20260223_1217.jpg
+2026-02-23 12:19:52,289 - INFO - Latest file already sent (skip): ShipCP2_20260223_1217.jpg
+2026-02-23 12:20:02,298 - INFO - Found new latest file: C:\Users\osanda\Downloads\ShipCP2_20260223_1220.jpg
+2026-02-23 12:20:05,304 - INFO - Opening chat: MeeeeeOsanda
+2026-02-23 12:21:10,823 - INFO - Clicked attach menu item: Photos & videos
+2026-02-23 12:21:10,969 - INFO - Selected image (waiting for media preview)...
+2026-02-23 12:21:29,086 - INFO - ✅ Sent PHOTO to 'MeeeeeOsanda': ShipCP2_20260223_1220.jpg
+2026-02-23 12:21:33,049 - INFO - ✅ Sent follow-up message to 'MeeeeeOsanda'
+2026-02-23 12:21:33,051 - INFO - ✅ Marked as sent (no duplicates): ShipCP2_20260223_1220.jpg
+2026-02-23 12:21:33,051 - INFO - Cycle done. Sent: ShipCP2_20260223_1220.jpg
+2026-02-23 12:21:43,059 - INFO - Latest file already sent (skip): ShipCP2_20260223_1220.jpg
+2026-02-23 12:21:53,074 - INFO - Latest file already sent (skip): ShipCP2_20260223_1220.jpg
+2026-02-23 12:22:03,088 - INFO - Latest file already sent (skip): ShipCP2_20260223_1220.jpg
+2026-02-23 12:22:13,106 - INFO - Latest file already sent (skip): ShipCP2_20260223_1220.jpg
+2026-02-23 12:22:23,119 - INFO - Latest file already sent (skip): ShipCP2_20260223_1220.jpg
+2026-02-23 12:22:33,136 - INFO - Latest file already sent (skip): ShipCP2_20260223_1220.jpg
+2026-02-23 12:22:43,149 - INFO - Latest file already sent (skip): ShipCP2_20260223_1220.jpg
+2026-02-23 12:22:53,167 - INFO - Latest file already sent (skip): ShipCP2_20260223_1220.jpg
+2026-02-23 12:23:03,175 - INFO - Latest file already sent (skip): ShipCP2_20260223_1220.jpg
+2026-02-23 12:23:13,189 - INFO - Latest file already sent (skip): ShipCP2_20260223_1220.jpg
+2026-02-23 12:23:23,207 - INFO - Latest file already sent (skip): ShipCP2_20260223_1220.jpg
+2026-02-23 12:23:33,215 - INFO - Latest file already sent (skip): ShipCP2_20260223_1220.jpg
+2026-02-23 12:23:43,223 - INFO - Latest file already sent (skip): ShipCP2_20260223_1220.jpg
+2026-02-23 12:23:53,232 - INFO - Latest file already sent (skip): ShipCP2_20260223_1220.jpg
+2026-02-23 12:24:03,240 - INFO - Latest file already sent (skip): ShipCP2_20260223_1220.jpg
+2026-02-23 12:24:13,249 - INFO - Latest file already sent (skip): ShipCP2_20260223_1220.jpg
+2026-02-23 12:24:23,263 - INFO - Latest file already sent (skip): ShipCP2_20260223_1220.jpg
+2026-02-23 12:24:33,278 - INFO - Latest file already sent (skip): ShipCP2_20260223_1220.jpg
+2026-02-23 12:24:43,286 - INFO - Latest file already sent (skip): ShipCP2_20260223_1220.jpg
+2026-02-23 12:24:53,300 - INFO - Latest file already sent (skip): ShipCP2_20260223_1220.jpg
+2026-02-23 12:25:03,310 - INFO - Latest file already sent (skip): ShipCP2_20260223_1220.jpg
+2026-02-23 12:25:13,318 - INFO - Latest file already sent (skip): ShipCP2_20260223_1220.jpg
+2026-02-23 12:25:23,330 - INFO - Latest file already sent (skip): ShipCP2_20260223_1220.jpg
+2026-02-23 12:25:33,347 - INFO - Latest file already sent (skip): ShipCP2_20260223_1220.jpg
+2026-02-23 12:25:43,359 - INFO - Latest file already sent (skip): ShipCP2_20260223_1220.jpg
+2026-02-23 12:25:53,367 - INFO - Latest file already sent (skip): ShipCP2_20260223_1220.jpg
+2026-02-23 12:26:03,380 - INFO - Latest file already sent (skip): ShipCP2_20260223_1220.jpg
+2026-02-23 12:26:13,388 - INFO - Latest file already sent (skip): ShipCP2_20260223_1220.jpg
+2026-02-23 12:26:23,403 - INFO - Latest file already sent (skip): ShipCP2_20260223_1220.jpg
+2026-02-23 12:26:33,411 - INFO - Latest file already sent (skip): ShipCP2_20260223_1220.jpg
+2026-02-23 12:26:43,421 - INFO - Latest file already sent (skip): ShipCP2_20260223_1220.jpg
+2026-02-23 12:26:53,437 - INFO - Latest file already sent (skip): ShipCP2_20260223_1220.jpg
+2026-02-23 12:27:03,445 - INFO - Latest file already sent (skip): ShipCP2_20260223_1220.jpg
+2026-02-23 12:27:13,459 - INFO - Latest file already sent (skip): ShipCP2_20260223_1220.jpg
+2026-02-23 12:27:23,477 - INFO - Latest file already sent (skip): ShipCP2_20260223_1220.jpg
+2026-02-23 12:27:33,489 - INFO - Latest file already sent (skip): ShipCP2_20260223_1220.jpg
+2026-02-23 12:27:43,507 - INFO - Latest file already sent (skip): ShipCP2_20260223_1220.jpg
+2026-02-23 12:27:53,520 - INFO - Latest file already sent (skip): ShipCP2_20260223_1220.jpg
+2026-02-23 12:28:03,527 - INFO - Found new latest file: C:\Users\osanda\Downloads\ShipCP2_20260223_1228.jpg
+2026-02-23 12:28:06,535 - INFO - Opening chat: MeeeeeOsanda
+2026-02-23 12:29:11,644 - INFO - Clicked attach menu item: Photos & videos
+2026-02-23 12:29:11,853 - INFO - Selected image (waiting for media preview)...
+2026-02-23 12:29:29,759 - INFO - ✅ Sent PHOTO to 'MeeeeeOsanda': ShipCP2_20260223_1228.jpg
+2026-02-23 12:29:33,709 - INFO - ✅ Sent follow-up message to 'MeeeeeOsanda'
+2026-02-23 12:29:33,711 - INFO - ✅ Marked as sent (no duplicates): ShipCP2_20260223_1228.jpg
+2026-02-23 12:29:33,712 - INFO - Cycle done. Sent: ShipCP2_20260223_1228.jpg
+2026-02-23 12:29:43,720 - INFO - Found new latest file: C:\Users\osanda\Downloads\ShipCP2_20260223_1229.jpg
+2026-02-23 12:29:46,727 - INFO - Opening chat: MeeeeeOsanda
+2026-02-23 12:30:52,005 - INFO - Clicked attach menu item: Photos & videos
+2026-02-23 12:30:52,136 - INFO - Selected image (waiting for media preview)...
+2026-02-23 12:31:10,173 - INFO - ✅ Sent PHOTO to 'MeeeeeOsanda': ShipCP2_20260223_1229.jpg
+2026-02-23 12:31:14,066 - INFO - ✅ Sent follow-up message to 'MeeeeeOsanda'
+2026-02-23 12:31:14,068 - INFO - ✅ Marked as sent (no duplicates): ShipCP2_20260223_1229.jpg
+2026-02-23 12:31:14,069 - INFO - Cycle done. Sent: ShipCP2_20260223_1229.jpg
+2026-02-23 12:31:24,077 - INFO - Latest file already sent (skip): ShipCP2_20260223_1229.jpg
+2026-02-23 12:31:34,090 - INFO - Latest file already sent (skip): ShipCP2_20260223_1229.jpg
+2026-02-23 12:31:44,107 - INFO - Latest file already sent (skip): ShipCP2_20260223_1229.jpg
+2026-02-23 12:31:54,119 - INFO - Latest file already sent (skip): ShipCP2_20260223_1229.jpg
+2026-02-23 12:32:04,135 - INFO - Latest file already sent (skip): ShipCP2_20260223_1229.jpg
+2026-02-23 12:32:14,149 - INFO - Latest file already sent (skip): ShipCP2_20260223_1229.jpg
+2026-02-23 12:32:24,157 - INFO - Latest file already sent (skip): ShipCP2_20260223_1229.jpg
+2026-02-23 12:32:34,170 - INFO - Latest file already sent (skip): ShipCP2_20260223_1229.jpg
+2026-02-23 12:32:44,178 - INFO - Latest file already sent (skip): ShipCP2_20260223_1229.jpg
+2026-02-23 12:32:54,186 - INFO - Found new latest file: C:\Users\osanda\Downloads\ShipCP2_20260223_1232.jpg
+2026-02-23 12:32:57,192 - INFO - Opening chat: MeeeeeOsanda
+2026-02-23 12:34:01,836 - INFO - Clicked attach menu item: Photos & videos
+2026-02-23 12:34:02,029 - INFO - Selected image (waiting for media preview)...
+2026-02-23 12:34:20,176 - INFO - ✅ Sent PHOTO to 'MeeeeeOsanda': ShipCP2_20260223_1232.jpg
+2026-02-23 12:34:24,182 - INFO - ✅ Sent follow-up message to 'MeeeeeOsanda'
+2026-02-23 12:34:24,184 - INFO - ✅ Marked as sent (no duplicates): ShipCP2_20260223_1232.jpg
+2026-02-23 12:34:24,185 - INFO - Cycle done. Sent: ShipCP2_20260223_1232.jpg
+2026-02-23 12:34:34,193 - INFO - Found new latest file: C:\Users\osanda\Downloads\ShipCP2_20260223_1233 (1).jpg
+2026-02-23 12:34:37,199 - INFO - Opening chat: MeeeeeOsanda
+2026-02-23 12:35:42,477 - INFO - Clicked attach menu item: Photos & videos
+2026-02-23 12:35:42,607 - INFO - Selected image (waiting for media preview)...
+2026-02-23 12:35:59,141 - INFO - ✅ Sent PHOTO to 'MeeeeeOsanda': ShipCP2_20260223_1233 (1).jpg
+2026-02-23 12:36:03,214 - INFO - ✅ Sent follow-up message to 'MeeeeeOsanda'
+2026-02-23 12:36:03,216 - INFO - ✅ Marked as sent (no duplicates): ShipCP2_20260223_1233 (1).jpg
+2026-02-23 12:36:03,216 - INFO - Cycle done. Sent: ShipCP2_20260223_1233 (1).jpg
+2026-02-23 12:36:13,226 - INFO - Latest file already sent (skip): ShipCP2_20260223_1233 (1).jpg
+2026-02-23 12:36:23,233 - INFO - Latest file already sent (skip): ShipCP2_20260223_1233 (1).jpg
+2026-02-23 12:36:33,241 - INFO - Latest file already sent (skip): ShipCP2_20260223_1233 (1).jpg
+2026-02-23 12:36:43,250 - INFO - Latest file already sent (skip): ShipCP2_20260223_1233 (1).jpg
+2026-02-23 12:36:53,258 - INFO - Latest file already sent (skip): ShipCP2_20260223_1233 (1).jpg
+2026-02-23 12:37:03,267 - INFO - Latest file already sent (skip): ShipCP2_20260223_1233 (1).jpg
+2026-02-23 12:37:13,280 - INFO - Latest file already sent (skip): ShipCP2_20260223_1233 (1).jpg
+2026-02-23 12:37:23,288 - INFO - Latest file already sent (skip): ShipCP2_20260223_1233 (1).jpg
+2026-02-23 12:37:33,300 - INFO - Latest file already sent (skip): ShipCP2_20260223_1233 (1).jpg
+2026-02-23 12:37:43,318 - INFO - Latest file already sent (skip): ShipCP2_20260223_1233 (1).jpg
+2026-02-23 12:37:53,330 - INFO - Latest file already sent (skip): ShipCP2_20260223_1233 (1).jpg
+2026-02-23 12:38:03,339 - INFO - Latest file already sent (skip): ShipCP2_20260223_1233 (1).jpg
+2026-02-23 12:38:13,347 - INFO - Latest file already sent (skip): ShipCP2_20260223_1233 (1).jpg
+2026-02-23 12:38:23,354 - INFO - Latest file already sent (skip): ShipCP2_20260223_1233 (1).jpg
+2026-02-23 12:38:33,362 - INFO - Latest file already sent (skip): ShipCP2_20260223_1233 (1).jpg
+2026-02-23 12:38:43,371 - INFO - Latest file already sent (skip): ShipCP2_20260223_1233 (1).jpg
+2026-02-23 12:38:53,379 - INFO - Latest file already sent (skip): ShipCP2_20260223_1233 (1).jpg
+2026-02-23 12:39:03,391 - INFO - Latest file already sent (skip): ShipCP2_20260223_1233 (1).jpg
+2026-02-23 12:39:13,408 - INFO - Latest file already sent (skip): ShipCP2_20260223_1233 (1).jpg
+2026-02-23 12:39:23,416 - INFO - Latest file already sent (skip): ShipCP2_20260223_1233 (1).jpg
+2026-02-23 12:39:33,425 - INFO - Latest file already sent (skip): ShipCP2_20260223_1233 (1).jpg
+2026-02-23 12:39:43,439 - INFO - Latest file already sent (skip): ShipCP2_20260223_1233 (1).jpg
+2026-02-23 12:39:53,458 - INFO - Latest file already sent (skip): ShipCP2_20260223_1233 (1).jpg
+2026-02-23 12:40:03,475 - INFO - Latest file already sent (skip): ShipCP2_20260223_1233 (1).jpg
+2026-02-23 12:40:13,485 - INFO - Latest file already sent (skip): ShipCP2_20260223_1233 (1).jpg
+2026-02-23 12:40:23,499 - INFO - Latest file already sent (skip): ShipCP2_20260223_1233 (1).jpg
+2026-02-23 12:40:33,517 - INFO - Latest file already sent (skip): ShipCP2_20260223_1233 (1).jpg
+2026-02-23 12:40:43,530 - INFO - Latest file already sent (skip): ShipCP2_20260223_1233 (1).jpg
+2026-02-23 12:40:53,548 - INFO - Latest file already sent (skip): ShipCP2_20260223_1233 (1).jpg
+2026-02-23 12:41:03,560 - INFO - Latest file already sent (skip): ShipCP2_20260223_1233 (1).jpg
+2026-02-23 12:41:13,578 - INFO - Latest file already sent (skip): ShipCP2_20260223_1233 (1).jpg
+2026-02-23 12:41:23,592 - INFO - Latest file already sent (skip): ShipCP2_20260223_1233 (1).jpg
+2026-02-23 12:41:33,601 - INFO - Latest file already sent (skip): ShipCP2_20260223_1233 (1).jpg
+2026-02-23 12:41:43,613 - INFO - Latest file already sent (skip): ShipCP2_20260223_1233 (1).jpg
+2026-02-23 12:41:53,628 - INFO - Latest file already sent (skip): ShipCP2_20260223_1233 (1).jpg
+2026-02-23 12:42:03,641 - INFO - Latest file already sent (skip): ShipCP2_20260223_1233 (1).jpg
+2026-02-23 12:42:13,654 - INFO - Latest file already sent (skip): ShipCP2_20260223_1233 (1).jpg
+2026-02-23 12:42:23,662 - INFO - Latest file already sent (skip): ShipCP2_20260223_1233 (1).jpg
+2026-02-23 12:42:33,670 - INFO - Latest file already sent (skip): ShipCP2_20260223_1233 (1).jpg
+2026-02-23 12:42:43,678 - INFO - Latest file already sent (skip): ShipCP2_20260223_1233 (1).jpg
+2026-02-23 12:42:53,692 - INFO - Latest file already sent (skip): ShipCP2_20260223_1233 (1).jpg
+2026-02-23 12:43:03,701 - INFO - Latest file already sent (skip): ShipCP2_20260223_1233 (1).jpg
+2026-02-23 12:43:13,709 - INFO - Latest file already sent (skip): ShipCP2_20260223_1233 (1).jpg
+2026-02-23 12:43:23,717 - INFO - Latest file already sent (skip): ShipCP2_20260223_1233 (1).jpg
+2026-02-23 12:43:33,725 - INFO - Latest file already sent (skip): ShipCP2_20260223_1233 (1).jpg
+2026-02-23 12:43:43,733 - INFO - Latest file already sent (skip): ShipCP2_20260223_1233 (1).jpg
+2026-02-23 12:43:53,747 - INFO - Latest file already sent (skip): ShipCP2_20260223_1233 (1).jpg
+2026-02-23 12:44:03,760 - INFO - Latest file already sent (skip): ShipCP2_20260223_1233 (1).jpg
+2026-02-23 12:44:13,768 - INFO - Latest file already sent (skip): ShipCP2_20260223_1233 (1).jpg
+2026-02-23 12:44:23,776 - INFO - Latest file already sent (skip): ShipCP2_20260223_1233 (1).jpg
+2026-02-23 12:44:33,784 - INFO - Latest file already sent (skip): ShipCP2_20260223_1233 (1).jpg
+2026-02-23 12:44:43,792 - INFO - Latest file already sent (skip): ShipCP2_20260223_1233 (1).jpg
+2026-02-23 12:44:53,801 - INFO - Latest file already sent (skip): ShipCP2_20260223_1233 (1).jpg
+2026-02-23 12:45:03,808 - INFO - Latest file already sent (skip): ShipCP2_20260223_1233 (1).jpg
+2026-02-23 12:45:13,821 - INFO - Latest file already sent (skip): ShipCP2_20260223_1233 (1).jpg
+2026-02-23 12:45:23,838 - INFO - Latest file already sent (skip): ShipCP2_20260223_1233 (1).jpg
+2026-02-23 12:45:33,846 - INFO - Latest file already sent (skip): ShipCP2_20260223_1233 (1).jpg
+2026-02-23 12:45:43,860 - INFO - Latest file already sent (skip): ShipCP2_20260223_1233 (1).jpg
+2026-02-23 12:45:53,872 - INFO - Latest file already sent (skip): ShipCP2_20260223_1233 (1).jpg
+2026-02-23 12:46:03,888 - INFO - Latest file already sent (skip): ShipCP2_20260223_1233 (1).jpg
+2026-02-23 12:46:13,897 - INFO - Latest file already sent (skip): ShipCP2_20260223_1233 (1).jpg
+2026-02-23 12:46:23,906 - INFO - Latest file already sent (skip): ShipCP2_20260223_1233 (1).jpg
+2026-02-23 12:46:33,914 - INFO - Latest file already sent (skip): ShipCP2_20260223_1233 (1).jpg
+2026-02-23 12:46:43,922 - INFO - Latest file already sent (skip): ShipCP2_20260223_1233 (1).jpg
+2026-02-23 12:46:53,931 - INFO - Latest file already sent (skip): ShipCP2_20260223_1233 (1).jpg
+2026-02-23 12:47:03,948 - INFO - Latest file already sent (skip): ShipCP2_20260223_1233 (1).jpg
+2026-02-23 12:47:13,961 - INFO - Latest file already sent (skip): ShipCP2_20260223_1233 (1).jpg
+2026-02-23 12:47:23,979 - INFO - Latest file already sent (skip): ShipCP2_20260223_1233 (1).jpg
+2026-02-23 12:47:33,987 - INFO - Latest file already sent (skip): ShipCP2_20260223_1233 (1).jpg
+2026-02-23 12:47:43,995 - INFO - Latest file already sent (skip): ShipCP2_20260223_1233 (1).jpg
+2026-02-23 12:47:54,003 - INFO - Latest file already sent (skip): ShipCP2_20260223_1233 (1).jpg
+2026-02-23 12:48:04,019 - INFO - Latest file already sent (skip): ShipCP2_20260223_1233 (1).jpg
+2026-02-23 12:48:14,038 - INFO - Latest file already sent (skip): ShipCP2_20260223_1233 (1).jpg
+2026-02-23 12:48:24,046 - INFO - Latest file already sent (skip): ShipCP2_20260223_1233 (1).jpg
+2026-02-23 12:48:34,053 - INFO - Latest file already sent (skip): ShipCP2_20260223_1233 (1).jpg
+2026-02-23 12:48:44,062 - INFO - Latest file already sent (skip): ShipCP2_20260223_1233 (1).jpg
+2026-02-23 12:48:54,070 - INFO - Latest file already sent (skip): ShipCP2_20260223_1233 (1).jpg
+2026-02-23 12:49:04,078 - INFO - Latest file already sent (skip): ShipCP2_20260223_1233 (1).jpg
+2026-02-23 12:49:14,086 - INFO - Latest file already sent (skip): ShipCP2_20260223_1233 (1).jpg
+2026-02-23 12:49:24,103 - INFO - Latest file already sent (skip): ShipCP2_20260223_1233 (1).jpg
+2026-02-23 12:49:34,119 - INFO - Latest file already sent (skip): ShipCP2_20260223_1233 (1).jpg
+2026-02-23 12:49:44,142 - INFO - Latest file already sent (skip): ShipCP2_20260223_1233 (1).jpg
+2026-02-23 12:49:54,150 - INFO - Latest file already sent (skip): ShipCP2_20260223_1233 (1).jpg
+2026-02-23 12:50:04,158 - INFO - Found new latest file: C:\Users\osanda\Downloads\ShipCP2_20260223_1249.jpg
+2026-02-23 12:50:07,189 - INFO - Opening chat: MeeeeeOsanda
+2026-02-23 12:51:12,753 - INFO - Clicked attach menu item: Photos & videos
+2026-02-23 12:51:12,913 - INFO - Selected image (waiting for media preview)...
+2026-02-23 12:51:29,792 - INFO - ✅ Sent PHOTO to 'MeeeeeOsanda': ShipCP2_20260223_1249.jpg
+2026-02-23 12:51:33,624 - INFO - ✅ Sent follow-up message to 'MeeeeeOsanda'
+2026-02-23 12:51:33,627 - INFO - ✅ Marked as sent (no duplicates): ShipCP2_20260223_1249.jpg
+2026-02-23 12:51:33,627 - INFO - Cycle done. Sent: ShipCP2_20260223_1249.jpg
+2026-02-23 12:51:43,635 - INFO - Latest file already sent (skip): ShipCP2_20260223_1249.jpg
+2026-02-23 12:51:53,650 - INFO - Latest file already sent (skip): ShipCP2_20260223_1249.jpg
+2026-02-23 12:52:03,661 - INFO - Latest file already sent (skip): ShipCP2_20260223_1249.jpg
+2026-02-23 12:52:13,679 - INFO - Latest file already sent (skip): ShipCP2_20260223_1249.jpg
+2026-02-23 12:52:23,687 - INFO - Latest file already sent (skip): ShipCP2_20260223_1249.jpg
+2026-02-23 12:52:33,695 - INFO - Latest file already sent (skip): ShipCP2_20260223_1249.jpg
+2026-02-23 12:52:43,716 - INFO - Latest file already sent (skip): ShipCP2_20260223_1249.jpg
+2026-02-23 12:52:53,730 - INFO - Latest file already sent (skip): ShipCP2_20260223_1249.jpg
+2026-02-23 12:53:03,741 - INFO - Latest file already sent (skip): ShipCP2_20260223_1249.jpg
+2026-02-23 12:53:13,759 - INFO - Latest file already sent (skip): ShipCP2_20260223_1249.jpg
+2026-02-23 12:53:23,770 - INFO - Latest file already sent (skip): ShipCP2_20260223_1249.jpg
+2026-02-23 12:53:33,788 - INFO - Latest file already sent (skip): ShipCP2_20260223_1249.jpg
+2026-02-23 12:53:43,801 - INFO - Latest file already sent (skip): ShipCP2_20260223_1249.jpg
+2026-02-23 12:53:53,812 - INFO - Latest file already sent (skip): ShipCP2_20260223_1249.jpg
+2026-02-23 12:54:03,820 - INFO - Latest file already sent (skip): ShipCP2_20260223_1249.jpg
+2026-02-23 12:54:13,838 - INFO - Latest file already sent (skip): ShipCP2_20260223_1249.jpg
+2026-02-23 12:54:23,851 - INFO - Latest file already sent (skip): ShipCP2_20260223_1249.jpg
+2026-02-23 12:54:33,868 - INFO - Latest file already sent (skip): ShipCP2_20260223_1249.jpg
+2026-02-23 12:54:43,886 - INFO - Latest file already sent (skip): ShipCP2_20260223_1249.jpg
+2026-02-23 12:54:53,900 - INFO - Latest file already sent (skip): ShipCP2_20260223_1249.jpg
+2026-02-23 12:55:03,908 - INFO - Latest file already sent (skip): ShipCP2_20260223_1249.jpg
+2026-02-23 12:55:13,916 - INFO - Latest file already sent (skip): ShipCP2_20260223_1249.jpg
+2026-02-23 12:55:23,925 - INFO - Latest file already sent (skip): ShipCP2_20260223_1249.jpg
+2026-02-23 12:55:33,932 - INFO - Latest file already sent (skip): ShipCP2_20260223_1249.jpg
+2026-02-23 12:55:43,940 - INFO - Latest file already sent (skip): ShipCP2_20260223_1249.jpg
+2026-02-23 12:55:53,957 - INFO - Latest file already sent (skip): ShipCP2_20260223_1249.jpg
+2026-02-23 12:56:03,965 - INFO - Latest file already sent (skip): ShipCP2_20260223_1249.jpg

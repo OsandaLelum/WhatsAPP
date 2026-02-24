@@ -1,0 +1,503 @@
+2026-02-19 16:21:55,171 - INFO - Download directory: C:\Users\osanda\Downloads
+2026-02-19 16:21:55,172 - INFO - Setting up Chrome...
+2026-02-19 16:22:00,309 - ERROR - Error setting up browser: Message: session not created: Chrome failed to start: crashed.
+  (session not created: DevToolsActivePort file doesn't exist)
+  (The process started from chrome location C:\Program Files\Google\Chrome\Application\chrome.exe is no longer running, so ChromeDriver is assuming that Chrome has crashed.); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x74f3e3
+	0x74f424
+	0x542090
+	0x577726
+	0x572750
+	0x5bae7f
+	0x5ba697
+	0x5aebb6
+	0x580319
+	0x5810d4
+	0x9a46a4
+	0x99f9a9
+	0x9bc940
+	0x7680f8
+	0x76fe4d
+	0x757c18
+	0x757de2
+	0x7418ea
+	0x75a76739
+	0x77168acf
+	0x77168a9d
+Traceback (most recent call last):
+  File "C:\Users\osanda\Downloads\whatsapp\NewBotV4.py", line 326, in setup_browser
+    self.driver = webdriver.Chrome(service=service, options=chrome_options)
+                  ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\osanda\AppData\Local\Programs\Python\Python314\Lib\site-packages\selenium\webdriver\chrome\webdriver.py", line 45, in __init__
+    super().__init__(
+    ~~~~~~~~~~~~~~~~^
+        browser_name=DesiredCapabilities.CHROME["browserName"],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+        keep_alive=keep_alive,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\osanda\AppData\Local\Programs\Python\Python314\Lib\site-packages\selenium\webdriver\chromium\webdriver.py", line 66, in __init__
+    super().__init__(command_executor=executor, options=self.options)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\osanda\AppData\Local\Programs\Python\Python314\Lib\site-packages\selenium\webdriver\common\webdriver.py", line 25, in __init__
+    super().__init__(*args, **kwargs)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\osanda\AppData\Local\Programs\Python\Python314\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 257, in __init__
+    self.start_session(capabilities)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\osanda\AppData\Local\Programs\Python\Python314\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 352, in start_session
+    response = self.execute(Command.NEW_SESSION, caps)["value"]
+               ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\osanda\AppData\Local\Programs\Python\Python314\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 432, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\osanda\AppData\Local\Programs\Python\Python314\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.SessionNotCreatedException: Message: session not created: Chrome failed to start: crashed.
+  (session not created: DevToolsActivePort file doesn't exist)
+  (The process started from chrome location C:\Program Files\Google\Chrome\Application\chrome.exe is no longer running, so ChromeDriver is assuming that Chrome has crashed.); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x74f3e3
+	0x74f424
+	0x542090
+	0x577726
+	0x572750
+	0x5bae7f
+	0x5ba697
+	0x5aebb6
+	0x580319
+	0x5810d4
+	0x9a46a4
+	0x99f9a9
+	0x9bc940
+	0x7680f8
+	0x76fe4d
+	0x757c18
+	0x757de2
+	0x7418ea
+	0x75a76739
+	0x77168acf
+	0x77168a9d
+
+2026-02-19 16:22:00,319 - ERROR - Failed to setup browser. Exiting...
+2026-02-19 16:22:09,262 - INFO - Download directory: C:\Users\osanda\Downloads
+2026-02-19 16:22:09,264 - INFO - Setting up Chrome...
+2026-02-19 16:22:17,584 - INFO - WhatsApp Web loaded successfully.
+2026-02-19 16:22:17,585 - INFO - First run scheduled at :27 -> 2026-02-19 16:26:59
+2026-02-19 16:26:59,693 - INFO - ========== CYCLE #1 (2026-02-19 16:26:59) ==========
+2026-02-19 16:26:59,694 - INFO - ----- Group cycle: MeeeeeeOsanda -----
+2026-02-19 16:26:59,698 - INFO - Opening chat: MeeeeeeOsanda
+2026-02-19 16:27:27,064 - ERROR - Failed sending 'ShipCP2' to 'MeeeeeeOsanda': Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x74f3e3
+	0x74f424
+	0x542090
+	0x58c51a
+	0x58c7bb
+	0x5ce212
+	0x5aee64
+	0x5cbb23
+	0x5aebb6
+	0x580319
+	0x5810d4
+	0x9a46a4
+	0x99f9a9
+	0x9bc940
+	0x7680f8
+	0x76fe4d
+	0x757c18
+	0x757de2
+	0x7418ea
+	0x75a76739
+	0x77168acf
+	0x77168a9d
+Traceback (most recent call last):
+  File "C:\Users\osanda\Downloads\whatsapp\NewBotV4.py", line 427, in run_once_cycle
+    self.send_file_as_photo(group, fp, caption=caption)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\osanda\Downloads\whatsapp\NewBotV4.py", line 378, in send_file_as_photo
+    self.open_chat(contact_name)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\osanda\Downloads\whatsapp\NewBotV4.py", line 362, in open_chat
+    contact = WebDriverWait(self.driver, 25).until(
+        EC.element_to_be_clickable((By.XPATH, f"//span[@title='{contact_name}']"))
+    )
+  File "C:\Users\osanda\AppData\Local\Programs\Python\Python314\Lib\site-packages\selenium\webdriver\support\wait.py", line 121, in until
+    raise TimeoutException(message, screen, stacktrace)
+selenium.common.exceptions.TimeoutException: Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x74f3e3
+	0x74f424
+	0x542090
+	0x58c51a
+	0x58c7bb
+	0x5ce212
+	0x5aee64
+	0x5cbb23
+	0x5aebb6
+	0x580319
+	0x5810d4
+	0x9a46a4
+	0x99f9a9
+	0x9bc940
+	0x7680f8
+	0x76fe4d
+	0x757c18
+	0x757de2
+	0x7418ea
+	0x75a76739
+	0x77168acf
+	0x77168a9d
+
+2026-02-19 16:27:27,074 - INFO - Opening chat: MeeeeeeOsanda
+2026-02-19 16:27:54,441 - ERROR - Failed sending 'ST3_TBM_SHIFT' to 'MeeeeeeOsanda': Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x74f3e3
+	0x74f424
+	0x542090
+	0x58c51a
+	0x58c7bb
+	0x5ce212
+	0x5aee64
+	0x5cbb23
+	0x5aebb6
+	0x580319
+	0x5810d4
+	0x9a46a4
+	0x99f9a9
+	0x9bc940
+	0x7680f8
+	0x76fe4d
+	0x757c18
+	0x757de2
+	0x7418ea
+	0x75a76739
+	0x77168acf
+	0x77168a9d
+Traceback (most recent call last):
+  File "C:\Users\osanda\Downloads\whatsapp\NewBotV4.py", line 427, in run_once_cycle
+    self.send_file_as_photo(group, fp, caption=caption)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\osanda\Downloads\whatsapp\NewBotV4.py", line 378, in send_file_as_photo
+    self.open_chat(contact_name)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\osanda\Downloads\whatsapp\NewBotV4.py", line 362, in open_chat
+    contact = WebDriverWait(self.driver, 25).until(
+        EC.element_to_be_clickable((By.XPATH, f"//span[@title='{contact_name}']"))
+    )
+  File "C:\Users\osanda\AppData\Local\Programs\Python\Python314\Lib\site-packages\selenium\webdriver\support\wait.py", line 121, in until
+    raise TimeoutException(message, screen, stacktrace)
+selenium.common.exceptions.TimeoutException: Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x74f3e3
+	0x74f424
+	0x542090
+	0x58c51a
+	0x58c7bb
+	0x5ce212
+	0x5aee64
+	0x5cbb23
+	0x5aebb6
+	0x580319
+	0x5810d4
+	0x9a46a4
+	0x99f9a9
+	0x9bc940
+	0x7680f8
+	0x76fe4d
+	0x757c18
+	0x757de2
+	0x7418ea
+	0x75a76739
+	0x77168acf
+	0x77168a9d
+
+2026-02-19 16:27:54,478 - INFO - Opening chat: MeeeeeeOsanda
+2026-02-19 16:28:21,854 - ERROR - Failed sending 'ST3_Curing' to 'MeeeeeeOsanda': Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x74f3e3
+	0x74f424
+	0x542090
+	0x58c51a
+	0x58c7bb
+	0x5ce212
+	0x5aee64
+	0x5cbb23
+	0x5aebb6
+	0x580319
+	0x5810d4
+	0x9a46a4
+	0x99f9a9
+	0x9bc940
+	0x7680f8
+	0x76fe4d
+	0x757c18
+	0x757de2
+	0x7418ea
+	0x75a76739
+	0x77168acf
+	0x77168a9d
+Traceback (most recent call last):
+  File "C:\Users\osanda\Downloads\whatsapp\NewBotV4.py", line 427, in run_once_cycle
+    self.send_file_as_photo(group, fp, caption=caption)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\osanda\Downloads\whatsapp\NewBotV4.py", line 378, in send_file_as_photo
+    self.open_chat(contact_name)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\osanda\Downloads\whatsapp\NewBotV4.py", line 362, in open_chat
+    contact = WebDriverWait(self.driver, 25).until(
+        EC.element_to_be_clickable((By.XPATH, f"//span[@title='{contact_name}']"))
+    )
+  File "C:\Users\osanda\AppData\Local\Programs\Python\Python314\Lib\site-packages\selenium\webdriver\support\wait.py", line 121, in until
+    raise TimeoutException(message, screen, stacktrace)
+selenium.common.exceptions.TimeoutException: Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x74f3e3
+	0x74f424
+	0x542090
+	0x58c51a
+	0x58c7bb
+	0x5ce212
+	0x5aee64
+	0x5cbb23
+	0x5aebb6
+	0x580319
+	0x5810d4
+	0x9a46a4
+	0x99f9a9
+	0x9bc940
+	0x7680f8
+	0x76fe4d
+	0x757c18
+	0x757de2
+	0x7418ea
+	0x75a76739
+	0x77168acf
+	0x77168a9d
+
+2026-02-19 16:28:21,858 - INFO - ✅ Cycle #1 completed.
+2026-02-19 16:28:21,858 - INFO - Next run (at :27): 2026-02-19 17:26:59
+2026-02-19 16:45:02,304 - INFO - Bot stopped by user (Ctrl+C).
+2026-02-19 16:45:02,305 - INFO - Closing browser...
+2026-02-19 16:45:14,550 - INFO - Browser closed.
+2026-02-20 08:41:45,289 - INFO - Download directory: C:\Users\osanda\Downloads
+2026-02-20 08:41:45,291 - INFO - Setting up Chrome...
+2026-02-20 08:41:53,951 - INFO - WhatsApp Web loaded successfully.
+2026-02-20 08:41:53,951 - INFO - First run scheduled at :27 -> 2026-02-20 09:26:59
+2026-02-20 08:42:23,341 - INFO - Download directory: C:\Users\osanda\Downloads
+2026-02-20 08:42:23,343 - INFO - Setting up Chrome...
+2026-02-20 08:42:31,906 - INFO - WhatsApp Web loaded successfully.
+2026-02-20 08:42:31,907 - INFO - First run scheduled at :45 -> 2026-02-20 08:44:59
+2026-02-20 08:44:59,954 - INFO - ========== CYCLE #1 (2026-02-20 08:44:59) ==========
+2026-02-20 08:44:59,955 - INFO - ----- Group cycle: MeeeeeeOsanda -----
+2026-02-20 08:44:59,960 - INFO - Opening chat: MeeeeeeOsanda
+2026-02-20 08:45:27,412 - ERROR - Failed sending 'ShipCP2' to 'MeeeeeeOsanda': Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x74f3e3
+	0x74f424
+	0x542090
+	0x58c51a
+	0x58c7bb
+	0x5ce212
+	0x5aee64
+	0x5cbb23
+	0x5aebb6
+	0x580319
+	0x5810d4
+	0x9a46a4
+	0x99f9a9
+	0x9bc940
+	0x7680f8
+	0x76fe4d
+	0x757c18
+	0x757de2
+	0x7418ea
+	0x75a76739
+	0x77168acf
+	0x77168a9d
+Traceback (most recent call last):
+  File "C:\Users\osanda\Downloads\whatsapp\NewBotV4.py", line 427, in run_once_cycle
+    self.send_file_as_photo(group, fp, caption=caption)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\osanda\Downloads\whatsapp\NewBotV4.py", line 378, in send_file_as_photo
+    self.open_chat(contact_name)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\osanda\Downloads\whatsapp\NewBotV4.py", line 362, in open_chat
+    contact = WebDriverWait(self.driver, 25).until(
+        EC.element_to_be_clickable((By.XPATH, f"//span[@title='{contact_name}']"))
+    )
+  File "C:\Users\osanda\AppData\Local\Programs\Python\Python314\Lib\site-packages\selenium\webdriver\support\wait.py", line 121, in until
+    raise TimeoutException(message, screen, stacktrace)
+selenium.common.exceptions.TimeoutException: Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x74f3e3
+	0x74f424
+	0x542090
+	0x58c51a
+	0x58c7bb
+	0x5ce212
+	0x5aee64
+	0x5cbb23
+	0x5aebb6
+	0x580319
+	0x5810d4
+	0x9a46a4
+	0x99f9a9
+	0x9bc940
+	0x7680f8
+	0x76fe4d
+	0x757c18
+	0x757de2
+	0x7418ea
+	0x75a76739
+	0x77168acf
+	0x77168a9d
+
+2026-02-20 08:45:27,423 - INFO - Opening chat: MeeeeeeOsanda
+2026-02-20 08:45:54,838 - ERROR - Failed sending 'ST3_TBM_SHIFT' to 'MeeeeeeOsanda': Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x74f3e3
+	0x74f424
+	0x542090
+	0x58c51a
+	0x58c7bb
+	0x5ce212
+	0x5aee64
+	0x5cbb23
+	0x5aebb6
+	0x580319
+	0x5810d4
+	0x9a46a4
+	0x99f9a9
+	0x9bc940
+	0x7680f8
+	0x76fe4d
+	0x757c18
+	0x757de2
+	0x7418ea
+	0x75a76739
+	0x77168acf
+	0x77168a9d
+Traceback (most recent call last):
+  File "C:\Users\osanda\Downloads\whatsapp\NewBotV4.py", line 427, in run_once_cycle
+    self.send_file_as_photo(group, fp, caption=caption)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\osanda\Downloads\whatsapp\NewBotV4.py", line 378, in send_file_as_photo
+    self.open_chat(contact_name)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\osanda\Downloads\whatsapp\NewBotV4.py", line 362, in open_chat
+    contact = WebDriverWait(self.driver, 25).until(
+        EC.element_to_be_clickable((By.XPATH, f"//span[@title='{contact_name}']"))
+    )
+  File "C:\Users\osanda\AppData\Local\Programs\Python\Python314\Lib\site-packages\selenium\webdriver\support\wait.py", line 121, in until
+    raise TimeoutException(message, screen, stacktrace)
+selenium.common.exceptions.TimeoutException: Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x74f3e3
+	0x74f424
+	0x542090
+	0x58c51a
+	0x58c7bb
+	0x5ce212
+	0x5aee64
+	0x5cbb23
+	0x5aebb6
+	0x580319
+	0x5810d4
+	0x9a46a4
+	0x99f9a9
+	0x9bc940
+	0x7680f8
+	0x76fe4d
+	0x757c18
+	0x757de2
+	0x7418ea
+	0x75a76739
+	0x77168acf
+	0x77168a9d
+
+2026-02-20 08:45:54,878 - INFO - Opening chat: MeeeeeeOsanda
+2026-02-20 08:46:22,226 - ERROR - Failed sending 'ST3_Curing' to 'MeeeeeeOsanda': Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x74f3e3
+	0x74f424
+	0x542090
+	0x58c51a
+	0x58c7bb
+	0x5ce212
+	0x5aee64
+	0x5cbb23
+	0x5aebb6
+	0x580319
+	0x5810d4
+	0x9a46a4
+	0x99f9a9
+	0x9bc940
+	0x7680f8
+	0x76fe4d
+	0x757c18
+	0x757de2
+	0x7418ea
+	0x75a76739
+	0x77168acf
+	0x77168a9d
+Traceback (most recent call last):
+  File "C:\Users\osanda\Downloads\whatsapp\NewBotV4.py", line 427, in run_once_cycle
+    self.send_file_as_photo(group, fp, caption=caption)
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\osanda\Downloads\whatsapp\NewBotV4.py", line 378, in send_file_as_photo
+    self.open_chat(contact_name)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\osanda\Downloads\whatsapp\NewBotV4.py", line 362, in open_chat
+    contact = WebDriverWait(self.driver, 25).until(
+        EC.element_to_be_clickable((By.XPATH, f"//span[@title='{contact_name}']"))
+    )
+  File "C:\Users\osanda\AppData\Local\Programs\Python\Python314\Lib\site-packages\selenium\webdriver\support\wait.py", line 121, in until
+    raise TimeoutException(message, screen, stacktrace)
+selenium.common.exceptions.TimeoutException: Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x74f3e3
+	0x74f424
+	0x542090
+	0x58c51a
+	0x58c7bb
+	0x5ce212
+	0x5aee64
+	0x5cbb23
+	0x5aebb6
+	0x580319
+	0x5810d4
+	0x9a46a4
+	0x99f9a9
+	0x9bc940
+	0x7680f8
+	0x76fe4d
+	0x757c18
+	0x757de2
+	0x7418ea
+	0x75a76739
+	0x77168acf
+	0x77168a9d
+
+2026-02-20 08:46:22,230 - INFO - ✅ Cycle #1 completed.
+2026-02-20 08:46:22,230 - INFO - Next run (at :45): 2026-02-20 09:44:59
+2026-02-20 08:50:57,292 - INFO - Bot stopped by user (Ctrl+C).
+2026-02-20 08:50:57,293 - INFO - Closing browser...
+2026-02-20 08:51:09,472 - INFO - Browser closed.
